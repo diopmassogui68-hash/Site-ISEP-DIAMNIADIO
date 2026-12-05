@@ -1,0 +1,322 @@
+{
+  "hero": [
+    {
+      "text": "EXPERTISE TECHNOLOGIQUE",
+      "size": 12
+    },
+    {
+      "text": "Réseaux, Sécurité et Internet des Objets",
+      "size": 64
+    },
+    {
+      "text": "Pilotez la transformation numérique en concevant des architectures réseaux robustes et des écosystèmes IoT hautement sécurisés.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Gouvernance des Réseaux et IoT",
+        "size": 36
+      },
+      {
+        "text": "À l'ère du tout-connecté, la protection et la fluidité des données sont des enjeux majeurs. Le programme de l'ISEP Amadou Traoré vous plonge au cœur de la cybersécurité, de l'administration des infrastructures et de l'innovation liée aux objets connectés. Devenez l'ingénieur qui sécurise les flux critiques et connecte le monde physique au Cloud avec une fiabilité à toute épreuve.",
+        "size": 18
+      },
+      {
+        "text": "95%",
+        "size": 36
+      },
+      {
+        "text": "TAUX D'INSERTION",
+        "size": 14
+      },
+      {
+        "text": "12+",
+        "size": 36
+      },
+      {
+        "text": "PROJETS RÉELS",
+        "size": 14
+      },
+      {
+        "image": "./assets/65e424fc-ef87-4c29-9e0e-d027717ed515.png",
+        "width": 2048,
+        "height": 1070
+      }
+    ],
+    [
+      {
+        "text": "Réseaux, Sécurité et Internet des Objets Avancé",
+        "size": 24
+      },
+      {
+        "text": "Expertise complète en conception de réseaux sécurisés, optimisation desprotocoles de communication IoT et gestion d'infrastructures connectées résilientes.",
+        "size": 16
+      },
+      {
+        "text": "Linux",
+        "size": 12
+      },
+      {
+        "text": "VirtualBox",
+        "size": 12
+      },
+      {
+        "text": "Optimisation",
+        "size": 12
+      },
+      {
+        "text": "Cisco Packet Tracer",
+        "size": 24
+      },
+      {
+        "text": "Conception de services serveur modernes, création d’API scalables et gestion efficace des échanges de données pour des applications rapides et robustes.",
+        "size": 16
+      },
+      {
+        "text": "Monitoring des réseaux et de la sécurité",
+        "size": 24
+      },
+      {
+        "text": "Audit de sécurité en temps réel, détection d'intrusions et monitoring continu des ressources réseau et objets connectés.",
+        "size": 16
+      },
+      {
+        "text": "Infrastructures Cloud & Cybersécurité",
+        "size": 18
+      },
+      {
+        "text": "Architecture et déploiement de réseaux cloud-native",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Parcours Académique",
+        "size": 48
+      },
+      {
+        "text": "SEMESTRE 1",
+        "size": 16
+      },
+      {
+        "text": "Fondations Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Algorithmique avancée",
+        "size": 16
+      },
+      {
+        "text": "Programmation fondamentale",
+        "size": 16
+      },
+      {
+        "text": "Introduction Web",
+        "size": 16
+      },
+      {
+        "text": "Réseaux & Protocoles",
+        "size": 16
+      },
+      {
+        "text": "01",
+        "size": 16
+      },
+      {
+        "text": "02",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 2",
+        "size": 16
+      },
+      {
+        "text": "Ingénierie Web & Data",
+        "size": 24
+      },
+      {
+        "text": "JavaScript Avancé",
+        "size": 16
+      },
+      {
+        "text": "Node.js Essentials",
+        "size": 16
+      },
+      {
+        "text": "SQL & Modélisation",
+        "size": 16
+      },
+      {
+        "text": "Architectures REST",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 3",
+        "size": 16
+      },
+      {
+        "text": "Ecosystème & Infrastructure",
+        "size": 24
+      },
+      {
+        "text": "Framework Express.js",
+        "size": 16
+      },
+      {
+        "text": "JWT & Sécurité",
+        "size": 16
+      },
+      {
+        "text": "PostgreSQL Performance",
+        "size": 16
+      },
+      {
+        "text": "Docker & Virtualisation",
+        "size": 16
+      },
+      {
+        "text": "03",
+        "size": 16
+      },
+      {
+        "text": "04",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 4",
+        "size": 16
+      },
+      {
+        "text": "Professionnalisation",
+        "size": 24
+      },
+      {
+        "text": "Projet Professionnel Final",
+        "size": 16
+      },
+      {
+        "text": "Cloud Architecture (AWS)",
+        "size": 16
+      },
+      {
+        "text": "Stage en Entreprise",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Stack Technologique",
+        "size": 48
+      },
+      {
+        "text": "VirtualBox",
+        "size": 16
+      },
+      {
+        "text": "Cisco",
+        "size": 16
+      },
+      {
+        "text": "Node-RED",
+        "size": 16
+      },
+      {
+        "text": "MikroTik",
+        "size": 16
+      },
+      {
+        "text": "Nmap",
+        "size": 16
+      },
+      {
+        "text": "Wireshark",
+        "size": 16
+      },
+      {
+        "text": "Arduino IDE",
+        "size": 16
+      },
+      {
+        "text": "Mosquitto",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés de Carrière",
+        "size": 48
+      },
+      {
+        "text": "Administrateur Réseaux",
+        "size": 24
+      },
+      {
+        "text": "Assure la configuration, la sécurisation et la maintenance des infrastructures réseau",
+        "size": 16
+      },
+      {
+        "text": "Ingénieur Réseaux",
+        "size": 24
+      },
+      {
+        "text": "Conçoit, déploie et optimise des infrastructures réseau performantes et sécurisées pour assurer la connectivité.",
+        "size": 16
+      },
+      {
+        "text": "Technicien Cloud & Infrastructure",
+        "size": 24
+      },
+      {
+        "text": "Participe au déploiement, à l’administration et à la maintenance des infrastructures cloud et serveurs afin d’assurer la disponibilité.",
+        "size": 16
+      },
+      {
+        "image": "./assets/0ff9135f-d4dd-4db5-917e-2d5c790bd74c.png",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "text": "\"L'ISEP m'a donné les clés pour intégrer une Fintech dès ma sortie d'études grâce à la formation orientée micro-services.\"",
+        "size": 18
+      },
+      {
+        "text": "Massouda dieng — RSIoT 2023",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/3a7c00fb-720d-4931-a04e-6a0be49ed8bd.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/9260f59c-5342-433a-91ed-3035e0c5520f.png"
+}

@@ -1,0 +1,142 @@
+{
+  "hero": [
+    {
+      "text": "Contactez-nous",
+      "size": 48
+    },
+    {
+      "text": "Une question sur nos programmes, un projet de partenariat ou besoin d'informations² ? Notre équipe est à votre écoute pour construire ensemble l'avenir.",
+      "size": 18
+    },
+    {
+      "text": "En savoir + sur l’ISEPAT",
+      "size": 16
+    },
+    {
+      "text": "Devenir partenaire",
+      "size": 16
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Envoyez-nous un message",
+        "size": 32
+      },
+      {
+        "form": "contact"
+      },
+      {
+        "text": "Coordonnées",
+        "size": 24
+      },
+      {
+        "text": "Adresse",
+        "size": 14
+      },
+      {
+        "text": "Pôle Urbain de Diamniadio, Dakar, Sénégal",
+        "size": 16
+      },
+      {
+        "text": "Téléphone",
+        "size": 14
+      },
+      {
+        "text": "+221 33 800 00 00",
+        "size": 16
+      },
+      {
+        "text": "Email",
+        "size": 14
+      },
+      {
+        "text": "contact@isep-at.sn",
+        "size": 16
+      },
+      {
+        "text": "Suivez-nous",
+        "size": 24
+      },
+      {
+        "text": "Rejoignez notre communauté en ligne pour rester informé des dernières actualités de l'ISEP-AT.",
+        "size": 12
+      }
+    ],
+    [
+      {
+        "image": "./assets/0fbe05fa-2498-4394-8be5-45bb72f04570.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "text": "ISEP-AT",
+        "size": 24
+      },
+      {
+        "text": "Pôle Urbain de Diamniadio, Dakar, Sénégal",
+        "size": 16
+      },
+      {
+        "text": "Itinéraire",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Contacts par Département",
+        "size": 32
+      },
+      {
+        "text": "Département TIC",
+        "size": 14
+      },
+      {
+        "text": "tic@isep-diamniadio.sn",
+        "size": 16
+      },
+      {
+        "text": "Département Automobile",
+        "size": 14
+      },
+      {
+        "text": "auto@isep-diamniadio.sn",
+        "size": 16
+      },
+      {
+        "text": "Relations Entreprises",
+        "size": 14
+      },
+      {
+        "text": "partenariats@isep.sn",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 40
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "text": "Candidature Rapide",
+        "size": 16
+      },
+      {
+        "form": "admissions"
+      }
+    ]
+  ],
+  "cover": "./assets/19f58c15-0b86-4a79-aae5-24e2e0d0159e.png"
+}

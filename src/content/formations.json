@@ -1,0 +1,214 @@
+{
+  "hero": [
+    {
+      "text": "L'EXCELLENCE PAR LA PRATIQUE",
+      "size": 14
+    },
+    {
+      "text": "Nos Pôles d'Excellence",
+      "size": 56
+    },
+    {
+      "text": "L'ISEP Amadou Trawaré forme les leaders techniques de demain à travers des programmes innovants en technologies du numérique et expertise automobile de pointe.",
+      "size": 16
+    },
+    {
+      "text": "Déposer une candidature",
+      "size": 18
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "L'Approche par Compétences (APC)",
+        "size": 48
+      },
+      {
+        "text": "À l'ISEP Amadou Traoré, nous ne formons pas seulement des diplômés, mais des experts opérationnels. Notre pédagogie repose sur l'immersion, l'alternance et les projets réels en partenariat avec l'industrie.",
+        "size": 18
+      },
+      {
+        "text": "85%",
+        "size": 24
+      },
+      {
+        "text": "Pratique & Laboratoires",
+        "size": 16
+      },
+      {
+        "text": "100+",
+        "size": 24
+      },
+      {
+        "text": "Partenaires Industriels",
+        "size": 16
+      },
+      {
+        "text": "Industrie 4.0",
+        "size": 24
+      },
+      {
+        "text": "Intégration des dernières normes industrielles mondiales.",
+        "size": 16
+      },
+      {
+        "text": "Innovation Digital",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise des outils de développement et d'IA de pointe.",
+        "size": 16
+      },
+      {
+        "text": "FILIÈRES TIC",
+        "size": 32
+      },
+      {
+        "text": "Technologies de l'Information et de la Communication",
+        "size": 16
+      },
+      {
+        "text": "Maîtrisez les infrastructures de demain. Notre pôle TIC combine théorie rigoureuse et immersion pratique dans les environnements cloud, IA et cybersécurité.",
+        "size": 16
+      },
+      {
+        "text": "APD",
+        "size": 15,
+        "href": "?page=formation-529-9863"
+      },
+      {
+        "text": "RSIoT",
+        "size": 15,
+        "href": "?page=formation-529-8664"
+      },
+      {
+        "text": "ASSC",
+        "size": 16,
+        "href": "?page=formation-529-9612"
+      },
+      {
+        "text": "ABD",
+        "size": 16,
+        "href": "?page=formation-529-10066"
+      },
+      {
+        "text": "DBE",
+        "size": 16,
+        "href": "?page=formation-529-8275"
+      },
+      {
+        "text": "DFE",
+        "size": 16,
+        "href": "?page=formation-529-9240"
+      },
+      {
+        "text": "Voir le détail des filières",
+        "size": 16
+      },
+      {
+        "image": "./assets/03588ede-4111-4960-8ce0-01aa964e9402.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "image": "./assets/9fd638ec-45be-4b7b-9f46-ea4c7b9999ca.png",
+        "width": 1537,
+        "height": 1023
+      }
+    ],
+    [
+      {
+        "image": "./assets/ab510173-29c5-412b-ba63-56f8fb7ff436.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "image": "./assets/9d18ae12-c798-427f-a470-17e4a50d7af8.png",
+        "width": 2048,
+        "height": 1224
+      },
+      {
+        "text": "FILIÈRES AUTOMOBILES",
+        "size": 32
+      },
+      {
+        "text": "Haute Expertise Automobile",
+        "size": 16
+      },
+      {
+        "text": "L'industrie automobile subit une révolution numérique. Nous formons des experts capables d'intervenir sur les systèmes embarqués, les moteurs hybrides et le diagnostic de haute précision.",
+        "size": 16
+      },
+      {
+        "text": "EEA",
+        "size": 16,
+        "href": "?page=formation-529-10109"
+      },
+      {
+        "text": "CPA",
+        "size": 16,
+        "href": "?page=formation-529-9067"
+      },
+      {
+        "text": "EMA",
+        "size": 16,
+        "href": "?page=formation-514-6434"
+      },
+      {
+        "text": "FCA",
+        "size": 16,
+        "href": "?page=formation-529-10313"
+      },
+      {
+        "text": "Consulter la brochure",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Infrastructures Communes",
+        "size": 40
+      },
+      {
+        "text": "Des espaces pensés pour l'échange, la créativité et la collaboration interdisciplinaire entre nos différents pôles.",
+        "size": 16
+      },
+      {
+        "image": "./assets/7c2055d9-8aa1-4358-acca-b7655564d670.png",
+        "width": 2048,
+        "height": 1415
+      },
+      {
+        "text": "Digital Innovation Hub",
+        "size": 24
+      },
+      {
+        "text": "Espace de prototypage rapide et d'incubation.",
+        "size": 16
+      },
+      {
+        "image": "./assets/6d225550-b3b8-41b1-ad88-1e21544a3129.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "Médiathèque Technique",
+        "size": 18
+      },
+      {
+        "text": "MAKERPLACE",
+        "size": 32
+      },
+      {
+        "text": "De l'idée au projet d'entreprise.",
+        "size": 14
+      },
+      {
+        "image": "./assets/7297313c-71c4-489c-aeac-5b72e30d9c91.png",
+        "width": 2048,
+        "height": 1489
+      }
+    ]
+  ],
+  "cover": "./assets/2a7fd262-73c1-4246-b3fb-274bde6f0da3.png"
+}

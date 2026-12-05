@@ -1,0 +1,419 @@
+{
+  "hero": [
+    {
+      "text": "À Propos de l'ISEP",
+      "size": 48
+    },
+    {
+      "text": "L'excellence professionnelle pour l'avenir technologique du Sénégal.",
+      "size": 20
+    },
+    {
+      "text": "Découvrir nos filières",
+      "size": 16
+    },
+    {
+      "text": "Devenir partenaire",
+      "size": 16
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Notre Histoire",
+        "size": 40
+      },
+      {
+        "text": "L'excellence de notre institut réside dans son approche résolument tournée vers l'avenir, offrant des parcours de formation de haute qualité pour répondre aux besoins constants des entreprises.",
+        "size": 16
+      },
+      {
+        "text": "Vision d'un avenir basé sur le développement d'ISEP",
+        "size": 12
+      },
+      {
+        "text": "Historique ISEP développement d'ISEP",
+        "size": 12
+      },
+      {
+        "text": "Visionner des idées ambiances en construisant des métiers de l'informatique...",
+        "size": 12
+      },
+      {
+        "text": "Histoires de demain le développement de l'informatique...",
+        "size": 12
+      },
+      {
+        "image": "./assets/26dfb3bd-84d4-48ea-be70-98d136c1b3c2.png",
+        "width": 2048,
+        "height": 1070
+      },
+      {
+        "image": "./assets/25a3affc-424a-4878-9a06-5aade4afc14a.png",
+        "width": 1537,
+        "height": 1023
+      },
+      {
+        "image": "./assets/3c15d75b-255b-4947-b253-cb7ce264c24a.png",
+        "width": 1592,
+        "height": 988
+      },
+      {
+        "image": "./assets/25a3affc-424a-4878-9a06-5aade4afc14a.png",
+        "width": 1537,
+        "height": 1023
+      }
+    ],
+    [
+      {
+        "image": "./assets/8799d8f0-edee-42b2-ba1b-f2d790273901.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "image": "./assets/e648bfc3-9a22-4360-9eea-ca985ad5654c.png",
+        "width": 2048,
+        "height": 1508
+      },
+      {
+        "text": "Mot du directeur",
+        "size": 40
+      },
+      {
+        "text": "\"Bienvenue à l’ISEP Amadou Trawré de Diamniadio. Notre mission dépasse largement la simple transmission de connaissances théoriques. Nous avons pour ambition de former des professionnels compétents, des praticiens agiles et des innovateurs capables de répondre efficacement aux exigences d’un monde en constante évolution. À travers une pédagogie centrée sur la pratique, l’expérimentation et l’immersion professionnelle, nous préparons nos étudiants à intégrer rapidement le marché du travail tout en développant leur esprit d’initiative, leur créativité et leur sens des responsabilités. L’ISEP-AT Diamniadio se veut un espace d’excellence, d’innovation et d’ouverture, où chaque apprenant bénéficie d’un accompagnement favorisant son épanouissement académique et professionnel. Ensemble, nous construisons une jeunesse qualifiée, ambitieuse et prête à contribuer activement au développement du Sénégal de demain.\"",
+        "size": 16
+      },
+      {
+        "text": "Dr. Mouhamadou Moustapha Sarr",
+        "size": 16
+      },
+      {
+        "text": "Directeur Général, ISEP Amadou Trawaré depuis Fevrier 2026",
+        "size": 13
+      }
+    ],
+    [
+      {
+        "text": "Mission",
+        "size": 24
+      },
+      {
+        "text": "Former des techniciens supérieurs hautement qualifiés, directement opérationnels, en adéquation avec les besoins du marché de l'emploi.",
+        "size": 16
+      },
+      {
+        "text": "Vision",
+        "size": 24
+      },
+      {
+        "text": "Devenir l'institution de référence en Afrique de l'Ouest pour l'enseignement professionnel technologique et numérique.",
+        "size": 16
+      },
+      {
+        "text": "Valeurs",
+        "size": 24
+      },
+      {
+        "text": "Excellence, Innovation, Intégrité, et Engagement envers le développement socio-économique de notre communauté.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "L’approche par les compétences (APC)",
+        "size": 40
+      },
+      {
+        "text": "school",
+        "size": 64
+      },
+      {
+        "text": "Pédagogie Inversée",
+        "size": 24
+      },
+      {
+        "text": "L'étudiant est acteur de son apprentissage. La théorie sert la pratique immédiate en atelier.",
+        "size": 16
+      },
+      {
+        "text": "settings_accessibility",
+        "size": 64
+      },
+      {
+        "text": "Immersion Industrielle",
+        "size": 24
+      },
+      {
+        "text": "50% du temps de formation est passé dans des situations professionnelles réelles ou simulées.",
+        "size": 16
+      },
+      {
+        "text": "emoji_events",
+        "size": 64
+      },
+      {
+        "text": "Validation Certifiante",
+        "size": 24
+      },
+      {
+        "text": "Des blocs de compétences validés par des jurys de professionnels du secteur privé.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Pourquoi nous choisir ?",
+        "size": 40
+      },
+      {
+        "text": "01",
+        "size": 18
+      },
+      {
+        "text": "Campus Ultra-moderne",
+        "size": 16
+      },
+      {
+        "text": "Situé au cœur de la cité de l'émergence à Diamniadio.",
+        "size": 14
+      },
+      {
+        "text": "02",
+        "size": 18
+      },
+      {
+        "text": "Équipements High-Tech",
+        "size": 16
+      },
+      {
+        "text": "Laboratoires équipés des dernières technologies mondiales.",
+        "size": 14
+      },
+      {
+        "text": "03",
+        "size": 18
+      },
+      {
+        "text": "Partenariats Forts",
+        "size": 16
+      },
+      {
+        "text": "Collaboration avec des géants comme Huawei, Orange, Volvo.",
+        "size": 14
+      },
+      {
+        "text": "04",
+        "size": 18
+      },
+      {
+        "text": "Vie Étudiante",
+        "size": 16
+      },
+      {
+        "text": "Clubs robotique, sport, entrepreneuriat et culture.",
+        "size": 14
+      },
+      {
+        "text": "05",
+        "size": 18
+      },
+      {
+        "text": "Corps Professoral",
+        "size": 16
+      },
+      {
+        "text": "Formateurs certifiés et experts venus du monde industriel.",
+        "size": 14
+      },
+      {
+        "text": "06",
+        "size": 18
+      },
+      {
+        "text": "Innovation Lab",
+        "size": 16
+      },
+      {
+        "text": "Incubateur interne pour les startups de nos étudiants.",
+        "size": 14
+      },
+      {
+        "text": "07",
+        "size": 18
+      },
+      {
+        "text": "Mobilité",
+        "size": 16
+      },
+      {
+        "text": "Échanges académiques avec des instituts internationaux.",
+        "size": 14
+      },
+      {
+        "text": "08",
+        "size": 18
+      },
+      {
+        "text": "Futur Assuré",
+        "size": 16
+      },
+      {
+        "text": "Accompagnement personnalisé vers le premier emploi.",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "image": "./assets/65ce4f91-a72c-4fba-b877-2967ecfe6d40.png",
+        "width": 65536,
+        "height": 4293001688
+      },
+      {
+        "text": "Dominez l'Ère Numérique",
+        "size": 64
+      },
+      {
+        "text": "Notre pôle TIC forme les architectes du futur numérique. De l'IA à la cybersécurité, nous fournissons les outils pour coder le monde de demain.",
+        "size": 16
+      },
+      {
+        "text": "Pôle Informatique",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "HIGH PERFORMANCE ENGINEERING",
+        "size": 16
+      },
+      {
+        "text": "Révolutionnez la Mobilité",
+        "size": 48
+      },
+      {
+        "text": "Nos ateliers sont le reflet de l'industrie 4.0. Nous formons des techniciens capables d'intervenir sur les véhicules hybrides, électriques et autonomes.",
+        "size": 16
+      },
+      {
+        "text": "Pôle Automobile",
+        "size": 16
+      },
+      {
+        "image": "./assets/5cedf931-d864-4bdb-b951-089b3efe6391.png",
+        "width": 2048,
+        "height": 1420
+      }
+    ],
+    [
+      {
+        "text": "Notre Direction",
+        "size": 48
+      },
+      {
+        "image": "./assets/a0600c37-2bde-411e-836a-7c8f73a5ce99.png",
+        "width": 2048,
+        "height": 1508
+      },
+      {
+        "text": "Dr. Mouhamadou Moustapha Sarr",
+        "size": 20
+      },
+      {
+        "text": "DIRECTEUR GÉNÉRAL",
+        "size": 12
+      },
+      {
+        "image": "./assets/86dabae3-d21c-4804-bda2-272d4b515876.png",
+        "width": 2048,
+        "height": 1830
+      },
+      {
+        "text": "Mr. Amar Diop",
+        "size": 24
+      },
+      {
+        "text": "DIRECTEUR DES ETUDES",
+        "size": 12
+      },
+      {
+        "image": "./assets/f09519d0-eca8-4dd7-b954-cc96d821f0c9.png",
+        "width": 2048,
+        "height": 1746
+      },
+      {
+        "text": "Salif Sakho",
+        "size": 24
+      },
+      {
+        "text": "RESPONSABLE SCOLARITE",
+        "size": 12
+      },
+      {
+        "image": "./assets/19492c2e-9482-4641-b9ef-151577ec28ba.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "Libasse Sylla",
+        "size": 24
+      },
+      {
+        "text": "responsable departement tic",
+        "size": 12
+      },
+      {
+        "image": "./assets/bd60fa04-000c-46f9-8674-2d56c7e5f030.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "Quelque Chose Diallo",
+        "size": 24
+      },
+      {
+        "text": "RESPONSABLE DEPARTEMENT AUTOMOBILE",
+        "size": 12
+      },
+      {
+        "image": "./assets/dab73f79-d757-4cb3-818e-32a3f6149ece.png",
+        "width": 1596,
+        "height": 2048
+      },
+      {
+        "text": "Quelque Chose Diop",
+        "size": 24
+      },
+      {
+        "text": "RESPONSABLE COMMUNICATION",
+        "size": 12
+      }
+    ],
+    [
+      {
+        "text": "Quelques chiffres-clés",
+        "size": 40
+      },
+      {
+        "text": "2 Départements",
+        "size": 36
+      },
+      {
+        "text": "10 Filières",
+        "size": 36
+      },
+      {
+        "text": "1509 Apprenants",
+        "size": 36
+      },
+      {
+        "text": "7 Promotions",
+        "size": 36
+      },
+      {
+        "text": "+10 Partenaires",
+        "size": 36
+      }
+    ]
+  ],
+  "cover": "./assets/7f1e120c-6c09-4f84-9422-b46cd05a9c4e.png"
+}

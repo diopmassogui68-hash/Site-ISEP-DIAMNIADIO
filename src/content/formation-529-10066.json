@@ -1,0 +1,299 @@
+{
+  "hero": [
+    {
+      "text": "EXPERTISE TECHNOLOGIQUE",
+      "size": 12
+    },
+    {
+      "text": "Administration des Bases de Données - ABD",
+      "size": 64
+    },
+    {
+      "text": "Garantissez la fiabilité, la confidentialité et la haute disponibilité de l'information stratégique au sein d'une institution d'excellence.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Architecture de Données Hautes Performances",
+        "size": 36
+      },
+      {
+        "text": "La filière Administration des Bases de Données (ABD) de l'ISEP Amadou Traoré forme les experts chargés de concevoir et d'orchestrer des architectures de stockage robustes. Au lieu de se limiter au code web, notre cursus associe l'expertise en modélisation et optimisation des systèmes (SQL / NoSQL) à la maîtrise des environnements de données distribués et hautement résilients.",
+        "size": 18
+      },
+      {
+        "text": "95%",
+        "size": 36
+      },
+      {
+        "text": "TAUX D'INSERTION",
+        "size": 14
+      },
+      {
+        "text": "12+",
+        "size": 36
+      },
+      {
+        "text": "PROJETS RÉELS",
+        "size": 14
+      },
+      {
+        "image": "./assets/5a35cf08-943b-4dac-a1c4-1c59201ac157.png",
+        "width": 2048,
+        "height": 1070
+      },
+      {
+        "image": "./assets/adba5f22-929b-4251-a38f-f44751a7e5d1.png",
+        "width": 2048,
+        "height": 1365
+      }
+    ],
+    [
+      {
+        "text": "Compétences Développées",
+        "size": 36
+      },
+      {
+        "text": "Administration SQL Avancée",
+        "size": 24
+      },
+      {
+        "text": "Expertise complète sur les moteurs transactionnels, optimisation de requêtes et plans d'exécution.",
+        "size": 16
+      },
+      {
+        "text": "PL/SQL",
+        "size": 12
+      },
+      {
+        "text": "T-SQL",
+        "size": 12
+      },
+      {
+        "text": "Optimisation",
+        "size": 12
+      },
+      {
+        "text": "Cloud Database",
+        "size": 24
+      },
+      {
+        "text": "Migration et gestion Hybrid-Cloud",
+        "size": 16
+      },
+      {
+        "text": "NoSQL",
+        "size": 24
+      },
+      {
+        "text": "Gestion des données non structurées et systèmes Big Data.",
+        "size": 16
+      },
+      {
+        "text": "Supervision et Tuning des Serveurs de Données",
+        "size": 24
+      },
+      {
+        "text": "Analyse proactive des goulets d'étranglement, optimisation du temps de réponse des requêtes et gestion sécurisée des sauvegardes (backup/recovery).",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Parcours Académique",
+        "size": 32
+      },
+      {
+        "text": "Semestre 1",
+        "size": 24
+      },
+      {
+        "text": "Fondamentaux des systèmes et réseaux informatiques.",
+        "size": 16
+      },
+      {
+        "text": "• Architecture des ordinateurs",
+        "size": 14
+      },
+      {
+        "text": "• Protocoles TCP/IP & Routage",
+        "size": 14
+      },
+      {
+        "text": "1",
+        "size": 16
+      },
+      {
+        "text": "• Linux Advanced Admin",
+        "size": 14
+      },
+      {
+        "text": "• VMware & Hyper-V Essentials",
+        "size": 14
+      },
+      {
+        "text": "Semestre 2",
+        "size": 24
+      },
+      {
+        "text": "Administration Linux & Virtualisation.",
+        "size": 16
+      },
+      {
+        "text": "2",
+        "size": 16
+      },
+      {
+        "text": "Semestre 3",
+        "size": 24
+      },
+      {
+        "text": "Cloud, Kubernetes & Cybersécurité.",
+        "size": 16
+      },
+      {
+        "text": "• Cloud Architect (AWS/Azure)",
+        "size": 14
+      },
+      {
+        "text": "• Ethical Hacking & Pentest",
+        "size": 14
+      },
+      {
+        "text": "3",
+        "size": 16
+      },
+      {
+        "text": "• Projet de Fin d'Études",
+        "size": 14
+      },
+      {
+        "text": "• Stage Professionnel (6 mois)",
+        "size": 14
+      },
+      {
+        "text": "Semestre 4",
+        "size": 24
+      },
+      {
+        "text": "Projet Professionnel & Stage.",
+        "size": 16
+      },
+      {
+        "text": "4",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Stack Technologique",
+        "size": 40
+      },
+      {
+        "text": "React.js",
+        "size": 16
+      },
+      {
+        "text": "Tailwind CSS",
+        "size": 16
+      },
+      {
+        "text": "Figma",
+        "size": 16
+      },
+      {
+        "text": "Flutter",
+        "size": 16
+      },
+      {
+        "text": "TypeScript",
+        "size": 16
+      },
+      {
+        "text": "Next.js",
+        "size": 16
+      },
+      {
+        "text": "Node.js",
+        "size": 16
+      },
+      {
+        "text": "Three.js",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés de Carrière",
+        "size": 48
+      },
+      {
+        "text": "Développeur Back-End",
+        "size": 24
+      },
+      {
+        "text": "Concevoir les structures logicielles au cœur des applications métiers.",
+        "size": 16
+      },
+      {
+        "text": "Ingénieur Cloud",
+        "size": 24
+      },
+      {
+        "text": "Gérer et optimiser les infrastructures dématérialisées à grande échelle.",
+        "size": 16
+      },
+      {
+        "text": "Architecte API",
+        "size": 24
+      },
+      {
+        "text": "Standardiser les échanges de données entre services hétérogènes.",
+        "size": 16
+      },
+      {
+        "image": "./assets/f173925f-df16-43f7-9b9d-7d2a7c66723a.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "text": "\"L'ISEP m'a donné les clés pour intégrer une Fintech dès ma sortie d'études grâce à la formation orientée micro-services.\"",
+        "size": 18
+      },
+      {
+        "text": "AMADOU SALL — ALUMNI 2023",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/0c3b9d9d-9fd0-4b31-9ef4-08172b168998.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/adba5f22-929b-4251-a38f-f44751a7e5d1.png"
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr" data-page="{{page}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="{{base}}">
+  <script>
+    document.querySelector('base').href=document.baseURI;
+    try {
+      if (!location.hash && !new URLSearchParams(location.search).has('page') &&
+          !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+          (document.documentElement.dataset.page==='accueil' || !sessionStorage.getItem('isep-entrance'))) {
+        document.documentElement.dataset.entrance = 'first';
+        sessionStorage.setItem('isep-entrance', '1');
+      }
+    } catch {}
+  </script>
+  <title>{{title}} · ISEP Amadou Trawaré de Diamniadio</title>
+  {{preload}}
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="desktop.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="entrance-screen">
+    <div class="entrance-signature" aria-label="ISEP-AT Diamniadio">
+      <img alt="" width="282" height="179" src="./assets/ad2591a3-8324-4b91-b744-a17435266fc6.png">
+      <span class="intro-name" aria-hidden="true">{{signature}}</span>
+      <span class="intro-rule"></span>
+      <span class="intro-caption">Cité du Savoir · Diamniadio</span>
+    </div>
+    <button type="button" class="intro-skip">Passer</button>
+  </div>
+  <div id="root"></div>
+  <script>
+    const entry=document.createElement('script');
+    if(location.protocol==='file:')entry.src='pages/{{page}}.js';
+    else {entry.type='module';entry.src='app/site.js'}
+    document.body.append(entry);
+    const intro=document.querySelector('.entrance-screen');
+    const finishIntro=()=>{delete document.documentElement.dataset.entrance;window.dispatchEvent(new Event('isep:hero'))};
+    function openIntro(){
+      if(document.documentElement.dataset.entrance!=='first')return;
+      document.documentElement.dataset.entrance='opening';
+      window.dispatchEvent(new Event('isep:hero'));
+    }
+    if(document.documentElement.dataset.entrance){
+      const minimum=new Promise(resolve=>setTimeout(resolve,1550));
+      window.addEventListener('isep:ready',({detail})=>{
+        const cover=new Image();
+        if(detail)cover.src=detail;
+        Promise.all([minimum,detail?cover.decode().catch(()=>{}):null]).then(openIntro);
+      },{once:true});
+      setTimeout(openIntro,3700);
+    }
+    intro.addEventListener('animationend',e=>{if(e.animationName==='intro-lift')finishIntro()});
+    intro.querySelector('button').onclick=finishIntro;
+    window.addEventListener('keydown',e=>{if(e.key==='Escape')finishIntro()});
+    window.addEventListener('pagehide',finishIntro,{once:true});
+  </script>
+</body>
+</html>

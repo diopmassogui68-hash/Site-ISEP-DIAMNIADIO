@@ -1,0 +1,298 @@
+{
+  "hero": [
+    {
+      "text": "EXPERTISE TECHNOLOGIQUE",
+      "size": 12
+    },
+    {
+      "text": "Analyse de Performance Digitale",
+      "size": 64
+    },
+    {
+      "text": "Une formation d'excellence orientée Data Analytics, Business Intelligence et pilotage stratégique de la performance numérique. Formez-vous aux métiers de demain.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Pilotage de la Performance Digitale",
+        "size": 36
+      },
+      {
+        "text": "L'ISEP Amadou Traoré forme des experts capables de décrypter et d'optimiser l'impact réel des plateformes numériques. À travers le programme APD, nos étudiants apprennent à transformer les données brutes en stratégies d'amélioration continue. Notre cursus allie l'étude poussée des métriques aux outils d'audit les plus innovants du marché.",
+        "size": 18
+      },
+      {
+        "text": "95%",
+        "size": 36
+      },
+      {
+        "text": "TAUX D'INSERTION",
+        "size": 14
+      },
+      {
+        "text": "12+",
+        "size": 36
+      },
+      {
+        "text": "PROJETS RÉELS",
+        "size": 14
+      },
+      {
+        "image": "./assets/97a8759c-889e-4873-8174-057bad20c6b0.png",
+        "width": 2048,
+        "height": 1392
+      }
+    ],
+    [
+      {
+        "text": "Compétences Développées",
+        "size": 36
+      },
+      {
+        "text": "Data Analytics & Business Intelligence",
+        "size": 24
+      },
+      {
+        "text": "Exploitation avancée de SQL, modélisation de données dimensionnelle et création d'architectures décisionnelles performantes.",
+        "size": 16
+      },
+      {
+        "text": "PL/SQL",
+        "size": 12
+      },
+      {
+        "text": "T-SQL",
+        "size": 12
+      },
+      {
+        "text": "Optimisation",
+        "size": 12
+      },
+      {
+        "text": "Reporting & Viz",
+        "size": 24
+      },
+      {
+        "text": "Conception de dashboards interactifs sous Power BI et Tableau pour un pilotage en temps réel des indicateurs clés.",
+        "size": 16
+      },
+      {
+        "text": "Automation",
+        "size": 24
+      },
+      {
+        "text": "Scripting Python pour l'automatisation de la collecte et du traitement des données hétérogènes.",
+        "size": 16
+      },
+      {
+        "text": "Pilotage de la Performance",
+        "size": 24
+      },
+      {
+        "text": "Analyse des flux digitaux, optimisation du ROI et définition de KPIs stratégiques.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Parcours Académique",
+        "size": 36
+      },
+      {
+        "text": "Semestre 1",
+        "size": 24
+      },
+      {
+        "text": "IMMERSION & FONDATIONS",
+        "size": 16
+      },
+      {
+        "text": "• Architecture des ordinateurs",
+        "size": 14
+      },
+      {
+        "text": "• Protocoles TCP/IP & Routage",
+        "size": 14
+      },
+      {
+        "text": "1",
+        "size": 16
+      },
+      {
+        "text": "• Linux Advanced Admin",
+        "size": 14
+      },
+      {
+        "text": "• VMware & Hyper-V Essentials",
+        "size": 14
+      },
+      {
+        "text": "Semestre 2",
+        "size": 24
+      },
+      {
+        "text": "Administration Linux & Virtualisation.",
+        "size": 16
+      },
+      {
+        "text": "2",
+        "size": 16
+      },
+      {
+        "text": "Semestre 3",
+        "size": 24
+      },
+      {
+        "text": "Cloud, Kubernetes & Cybersécurité.",
+        "size": 16
+      },
+      {
+        "text": "• Cloud Architect (AWS/Azure)",
+        "size": 14
+      },
+      {
+        "text": "• Ethical Hacking & Pentest",
+        "size": 14
+      },
+      {
+        "text": "3",
+        "size": 16
+      },
+      {
+        "text": "• Projet de Fin d'Études",
+        "size": 14
+      },
+      {
+        "text": "• Stage Professionnel (6 mois)",
+        "size": 14
+      },
+      {
+        "text": "Semestre 4",
+        "size": 24
+      },
+      {
+        "text": "Projet Professionnel & Stage.",
+        "size": 16
+      },
+      {
+        "text": "4",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Stack Technologique",
+        "size": 48
+      },
+      {
+        "text": "React.js",
+        "size": 16
+      },
+      {
+        "text": "Tailwind CSS",
+        "size": 16
+      },
+      {
+        "text": "Figma",
+        "size": 16
+      },
+      {
+        "text": "Flutter",
+        "size": 16
+      },
+      {
+        "text": "TypeScript",
+        "size": 16
+      },
+      {
+        "text": "Next.js",
+        "size": 16
+      },
+      {
+        "text": "Node.js",
+        "size": 16
+      },
+      {
+        "text": "Three.js",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés de Carrière",
+        "size": 48
+      },
+      {
+        "text": "Développeur Back-End",
+        "size": 24
+      },
+      {
+        "text": "Concevoir les structures logicielles au cœur des applications métiers.",
+        "size": 16
+      },
+      {
+        "text": "Ingénieur Cloud",
+        "size": 24
+      },
+      {
+        "text": "Gérer et optimiser les infrastructures dématérialisées à grande échelle.",
+        "size": 16
+      },
+      {
+        "text": "Architecte API",
+        "size": 24
+      },
+      {
+        "text": "Standardiser les échanges de données entre services hétérogènes.",
+        "size": 16
+      },
+      {
+        "image": "./assets/f8f9ca57-e44c-40c0-b1c1-e21056dfacb4.png",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "text": "\"L'ISEP m'a donné les clés pour intégrer une Fintech dès ma sortie d'études grâce à la formation orientée micro-services.\"",
+        "size": 18
+      },
+      {
+        "text": "Massouda dieng — APD 2023",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/d1c282d4-0888-4212-9068-368c4a593ce7.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/be95c4a4-68c1-48ef-9292-6f1bffb83850.png"
+}

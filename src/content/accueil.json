@@ -1,0 +1,478 @@
+{
+  "hero": [
+    {
+      "text": "Diamniadio, Ville du futur",
+      "size": 14
+    },
+    {
+      "text": "L'excellence professionnelle et technologique du Sénégal",
+      "size": 56
+    },
+    {
+      "text": "Formez-vous aux métiers du futur dans un campus d'innovation de classe mondiale. Une pédagogie centrée sur les compétences pour une insertion garantie.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir les formations",
+      "size": 16,
+      "href": "?page=formations"
+    },
+    {
+      "text": "Candidater maintenant",
+      "size": 16
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "RENTRÉE OCTOBRE 2026",
+        "size": 24
+      },
+      {
+        "text": "METHODE APC",
+        "size": 24
+      },
+      {
+        "text": "Taux d’Insertion 94%",
+        "size": 24
+      },
+      {
+        "text": "10 Filières",
+        "size": 24
+      },
+      {
+        "text": "2 Départements ​",
+        "size": 24
+      }
+    ],
+    [
+      {
+        "text": "Institut Supérieure d’Enseignement Professionel Diamniadio",
+        "size": 36
+      },
+      {
+        "text": "L’Institut supérieur d’Enseignement professionnel (ISEP) de Diamniadio, crée par décret n° 2016-813 du 14 juin 2016, a « pour mission principale de former des titulaires du baccalauréat ou équivalent au grade de technicien supérieur, dans les domaines des Technologies de l’Information et de la Communication (TIC) et des métiers de l’automobile, ou tout autre domaine intéressant le développement territorial de la zone",
+        "size": 17
+      },
+      {
+        "text": "Notre approche pédagogique \"Learning by Doing\" immerge les étudiants dans des scénarios réels, utilisant les outils les plus avancés du marché pour optimiser les parcours clients, maximiser les retours sur investissement et piloter l'innovation par la donnée.",
+        "size": 17
+      },
+      {
+        "text": "12+",
+        "size": 32
+      },
+      {
+        "text": "PARTENAIRES TECH",
+        "size": 14
+      },
+      {
+        "text": "94%",
+        "size": 32
+      },
+      {
+        "text": "TAUX D'INSERTION",
+        "size": 14
+      },
+      {
+        "image": "./assets/1de3cd04-b7ee-4087-9db0-d7ff7ff03421.png",
+        "width": 1537,
+        "height": 1023
+      },
+      {
+        "text": "\"Une formation conçue pour répondre aux défis de la souveraineté numérique africaine avec 2400 heures de cours en APC.\"",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "image": "./assets/0245a3d5-6dd3-4791-9abf-2bac869ffd5c.png",
+        "width": 512,
+        "height": 512
+      },
+      {
+        "image": "./assets/65f033ea-e27b-4f6a-b3ee-3c6e44c985d9.png",
+        "width": 2048,
+        "height": 1508
+      },
+      {
+        "text": "Mot du directeur",
+        "size": 36
+      },
+      {
+        "text": "\"Bienvenue à l’ISEP-AT Diamniadio. Notre mission dépasse largement la simple transmission de connaissances théoriques. Nous avons pour ambition de former des professionnels compétents, des praticiens agiles et des innovateurs capables de répondre efficacement aux exigences d’un monde en constante évolution. À travers une pédagogie centrée sur la pratique, l’expérimentation et l’immersion professionnelle, nous préparons nos étudiants à intégrer rapidement le marché du travail tout en développant leur esprit d’initiative, leur créativité et leur sens des responsabilités. L’ISEP-AT Diamniadio se veut un espace d’excellence, d’innovation et d’ouverture, où chaque apprenant bénéficie d’un accompagnement favorisant son épanouissement académique et professionnel. Ensemble, nous construisons une jeunesse qualifiée, ambitieuse et prête à contribuer activement au développement du Sénégal de demain.\"",
+        "size": 16
+      },
+      {
+        "text": "Dr. Amadou Kane",
+        "size": 16
+      },
+      {
+        "text": "Directeur Général, ISEP Amadou Trawaré depuis Fevrier 2026",
+        "size": 13
+      },
+      {
+        "text": "Voir plus",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Pôles d'Excellence Technologique",
+        "size": 32
+      },
+      {
+        "image": "./assets/46429706-4d67-4dc5-ab93-1520a0b43434.png",
+        "width": 975,
+        "height": 1080
+      },
+      {
+        "text": "PÔLE INFORMATIQUE - TIC",
+        "size": 14
+      },
+      {
+        "text": "Département TIC",
+        "size": 32
+      },
+      {
+        "text": "Réseau Sécurité et Internet des Objets - RSIOT",
+        "size": 14
+      },
+      {
+        "text": "Analyse de Performances Digitale - APD",
+        "size": 14
+      },
+      {
+        "text": "Développement Backend - DBE",
+        "size": 14
+      },
+      {
+        "text": "Développement Frontend - DFE",
+        "size": 14
+      },
+      {
+        "text": "Administration des Bases de Données - ABD",
+        "size": 14
+      },
+      {
+        "text": "Administration Systèmes, Sécurité et Cloud - ASSC",
+        "size": 14
+      },
+      {
+        "image": "./assets/c35c0ff7-5f58-4704-96f7-4bfbadb7ffb9.png",
+        "width": 2048,
+        "height": 1209
+      },
+      {
+        "text": "PÔLE AUTOMOBILE",
+        "size": 14
+      },
+      {
+        "text": "Département Automobile",
+        "size": 32
+      },
+      {
+        "text": "Électromécanique Automobile - EMA",
+        "size": 14
+      },
+      {
+        "text": "Electricité et Electronique Automobile - EEA",
+        "size": 14
+      },
+      {
+        "text": "Carrosserie et Peinture Automobile - CPA",
+        "size": 14
+      },
+      {
+        "text": "Froid et Climatisation Automobile - FCA",
+        "size": 14
+      },
+      {
+        "text": "Visiter nos départements",
+        "size": 20
+      }
+    ],
+    [
+      {
+        "text": "Un écosystème d'apprentissage de classe mondiale",
+        "size": 32
+      },
+      {
+        "text": "Situé au cœur du pôle urbain de Diamniadio, notre campus offre des infrastructures à la pointe de la technologie. Chaque espace est conçu pour stimuler l'intelligence collective et la créativité.",
+        "size": 18
+      },
+      {
+        "text": "Salles Intelligentes",
+        "size": 24
+      },
+      {
+        "text": "Équipements interactifs de dernière génération pour un apprentissage hybride.",
+        "size": 16
+      },
+      {
+        "text": "Espaces Collaboratifs",
+        "size": 24
+      },
+      {
+        "text": "Des zones de co-working flexibles pour vos projets de groupe et startups.",
+        "size": 16
+      },
+      {
+        "text": "En Savoir +",
+        "size": 20
+      },
+      {
+        "image": "./assets/1ac0d0ed-dd03-438a-b205-f31c6e897d5c.png",
+        "width": 1592,
+        "height": 988
+      },
+      {
+        "text": "5000 m²",
+        "size": 36
+      },
+      {
+        "text": "DÉDIÉ À L'INNOVATION",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Actualités",
+        "size": 32
+      },
+      {
+        "text": "Restez informés des activités, des recherches et des partenariats.",
+        "size": 16
+      },
+      {
+        "text": "Toute l'actualité",
+        "size": 24
+      },
+      {
+        "image": "./assets/aec9360f-43f8-4931-bf36-425c9c0ca7d0.png",
+        "width": 2048,
+        "height": 1367
+      },
+      {
+        "text": "INNOVATION",
+        "size": 12
+      },
+      {
+        "text": "Lancement du nouveau Hub IA",
+        "size": 24
+      },
+      {
+        "text": "Tech-U inaugure un espace dédié à l'intelligence artificielle pour soutenir les",
+        "size": 16
+      },
+      {
+        "text": "Lire la suite",
+        "size": 16
+      },
+      {
+        "image": "./assets/c9842f60-9817-4c79-9d20-2bedc48fb4ca.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "PARTENARIAT",
+        "size": 12
+      },
+      {
+        "text": "Accord stratégique avec Huawei",
+        "size": 24
+      },
+      {
+        "text": "Un nouveau programme de certification en réseaux 5G pour nos étudiants en…",
+        "size": 16
+      },
+      {
+        "text": "Lire la suite",
+        "size": 16
+      },
+      {
+        "image": "./assets/777e3a85-503d-4506-b319-6765c40a3aa1.png",
+        "width": 2048,
+        "height": 1418
+      },
+      {
+        "text": "ÉVÉNEMENT",
+        "size": 12
+      },
+      {
+        "text": "Tech-U Challenge 2024",
+        "size": 24
+      },
+      {
+        "text": "Le plus grand hackathon universitaire du Sénégal revient en Octobre. Inscrivez-…",
+        "size": 16
+      },
+      {
+        "text": "Lire la suite",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Témoignages",
+        "size": 32
+      },
+      {
+        "text": "Restez informés des activités, des recherches et des partenariats.",
+        "size": 16
+      },
+      {
+        "text": "Fatou Diome",
+        "size": 16
+      },
+      {
+        "text": "INGÉNIERIE IA",
+        "size": 14
+      },
+      {
+        "text": "\"L'ISEP m'a offert une formation concrète qui m'a permis d'intégrer une startup technologique majeure avant même mon diplôme.\"",
+        "size": 16
+      },
+      {
+        "text": "Abdoulaye Kane",
+        "size": 16
+      },
+      {
+        "text": "EXPERT AUTOMOBILE",
+        "size": 14
+      },
+      {
+        "text": "\"Grâce aux ateliers de diagnostic",
+        "size": 16
+      },
+      {
+        "text": "moderne, j'ai acquis une expertise",
+        "size": 16
+      },
+      {
+        "text": "recherchée par les plus grands",
+        "size": 16
+      },
+      {
+        "text": "concessionnaires du pays.\"",
+        "size": 16
+      },
+      {
+        "text": "Awa Sy",
+        "size": 16
+      },
+      {
+        "text": "CYBER-ANALYSTE",
+        "size": 14
+      },
+      {
+        "text": "\"Le réseau de partenaires de l'ISEP est un véritable tremplin. On est en contact direct avec la réalité du marché.\"",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "L’ISEPAT en chiffres",
+        "size": 36
+      },
+      {
+        "text": "2",
+        "size": 64
+      },
+      {
+        "text": "DÉPARTEMENTS",
+        "size": 20
+      },
+      {
+        "text": "1509",
+        "size": 64
+      },
+      {
+        "text": "APPRENANTS",
+        "size": 20
+      },
+      {
+        "text": "7",
+        "size": 64
+      },
+      {
+        "text": "PROMOTIONS",
+        "size": 20
+      },
+      {
+        "text": "+10",
+        "size": 64
+      },
+      {
+        "text": "PartenarES",
+        "size": 20
+      },
+      {
+        "text": "10",
+        "size": 64
+      },
+      {
+        "text": "MÉTIERS",
+        "size": 20
+      }
+    ],
+    [
+      {
+        "text": "Le Modèle DISEP",
+        "size": 36
+      },
+      {
+        "text": "Une approche pédagogique hybride, garantissant l'insertion professionnelle immédiate.",
+        "size": 19
+      },
+      {
+        "text": "Socle Théorique Fort",
+        "size": 20
+      },
+      {
+        "text": "Fondations académiques solides dispensées par des experts du domaine.",
+        "size": 16
+      },
+      {
+        "text": "Immersion Professionnelle",
+        "size": 20
+      },
+      {
+        "text": "Alternance et stages longue durée au sein de nos entreprises partenaires.",
+        "size": 16
+      },
+      {
+        "text": "Diplôme Reconnu",
+        "size": 20
+      },
+      {
+        "text": "Certification d'État valorisée sur le marché du travail national et international.",
+        "size": 16
+      },
+      {
+        "image": "./assets/9aeb95da-83f4-4031-94e6-7448586e3e37.png",
+        "width": 2048,
+        "height": 1418
+      }
+    ],
+    [
+      {
+        "text": "AVENIR TECHNOLOGIQUE",
+        "size": 14
+      },
+      {
+        "text": "Construisons ensemble les talents technologiques de demain.",
+        "size": 64
+      },
+      {
+        "text": "L’ISEP Amadou Traoré forme une nouvelle génération de professionnels du numérique et de l’industrie à travers une pédagogie innovante et ancrée dans le réel.",
+        "size": 18
+      },
+      {
+        "text": "Objectifs stratégiques",
+        "size": 15
+      }
+    ]
+  ],
+  "cover": "./assets/52b8877c-7a37-4a0e-9f1d-de69f750bf3e.png"
+}

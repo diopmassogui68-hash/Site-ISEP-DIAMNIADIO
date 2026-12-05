@@ -1,0 +1,246 @@
+{
+  "hero": [
+    {
+      "text": "PÔLE AUTOMOBILE",
+      "size": 14
+    },
+    {
+      "text": "Électricité & Électronique Automobile",
+      "size": 64
+    },
+    {
+      "text": "Une formation professionnalisante spécialisée dans les systèmes électriques, électroniques et technologies embarquées des véhicules modernes. Façonnez l'avenir de la mobilité intelligente.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Excellence Pédagogique",
+        "size": 48
+      },
+      {
+        "text": "Notre programme allie théorie rigoureuse et pratique intensive pour former les futurs leaders de la maintenance esthétique automobile.",
+        "size": 18
+      }
+    ],
+    [
+      {
+        "text": "Systèmes Électriques",
+        "size": 24
+      },
+      {
+        "text": "Expertise approfondie en architecture de puissance et réseaux de bord 12V/48V/HV.",
+        "size": 16
+      },
+      {
+        "text": "Électronique Embarquée",
+        "size": 24
+      },
+      {
+        "text": "Conception et programmation des calculateurs (ECU) et modules de contrôle.",
+        "size": 16
+      },
+      {
+        "text": "Véhicules Connectés",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise des protocoles de communication ADAS et télématique de pointe.",
+        "size": 16
+      },
+      {
+        "text": "Employabilité",
+        "size": 24
+      },
+      {
+        "text": "95% de taux d'insertion professionnelle dans les 6 mois suivant le diplôme.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Compétences Clés",
+        "size": 48
+      },
+      {
+        "text": "Diagnostic Électronique",
+        "size": 24
+      },
+      {
+        "text": "Analyse experte via outils OBD-II de dernière génération.",
+        "size": 16
+      },
+      {
+        "text": "Maintenance Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Entretien des batteries HV et onduleurs.",
+        "size": 16
+      },
+      {
+        "text": "Analyse Circuits",
+        "size": 24
+      },
+      {
+        "text": "Étude fréquentielle et oscilloscopie avancée.",
+        "size": 16
+      },
+      {
+        "text": "Injection Élec.",
+        "size": 24
+      },
+      {
+        "text": "Pilotage électronique de combustion.",
+        "size": 16
+      },
+      {
+        "text": "CAN Bus & Réseaux",
+        "size": 24
+      },
+      {
+        "text": "Communication multiplexée et architectures de données haut débit.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Cursus Académique",
+        "size": 64
+      },
+      {
+        "text": "SEMESTRE 01",
+        "size": 14
+      },
+      {
+        "text": "Bases & Fondations",
+        "size": 32
+      },
+      {
+        "text": "Électricité générale, électronique analogique de base et introduction aux outils de mesure (Multimètres, alimentations stabilisées).",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 02",
+        "size": 14
+      },
+      {
+        "text": "Systèmes & Diagnostic",
+        "size": 32
+      },
+      {
+        "text": "Étude des capteurs/actionneurs et méthodologies de recherche de pannes sur bancs d'essais réels.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 03",
+        "size": 14
+      },
+      {
+        "text": "Injection & CAN Bus",
+        "size": 32
+      },
+      {
+        "text": "Réseaux multiplexés complexes et programmation des stratégies d'injection électronique.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 04",
+        "size": 14
+      },
+      {
+        "text": "Projet Pro & Stage",
+        "size": 32
+      },
+      {
+        "text": "Immersion en entreprise de 4 mois et soutenance d'un projet de fin d'études technologique.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Infrastructures de Pointe",
+        "size": 48
+      },
+      {
+        "text": "Cabines de Peinture Pressurisées",
+        "size": 16
+      },
+      {
+        "text": "Pistolets Haute Précision",
+        "size": 16
+      },
+      {
+        "text": "Bancs de Redressage Laser",
+        "size": 16
+      },
+      {
+        "text": "Laboratoires de Colorimétrie",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés Professionnels",
+        "size": 48
+      },
+      {
+        "text": "Technicien Électronique",
+        "size": 24
+      },
+      {
+        "text": "Expert en maintenance et réparation des calculateurs de bord.",
+        "size": 16
+      },
+      {
+        "text": "Diagnosticien",
+        "size": 24
+      },
+      {
+        "text": "Spécialiste de la détection de pannes complexes multiplexées.",
+        "size": 16
+      },
+      {
+        "text": "Spécialiste Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Intégrateur de nouvelles technologies et ADAS embarqués.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/999fc05c-0292-4f3c-9f3f-c39c569f29e4.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/62f1cec3-4bae-45ac-bc07-65bd9d7bfce6.png"
+}

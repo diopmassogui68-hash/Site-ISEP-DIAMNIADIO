@@ -1,0 +1,3 @@
+import {pages,pageLink} from './routes.js';
+export default function Information(){return <main className="information"><h1>Informations sur le site</h1><section id="mentions"><h2>Mentions légales</h2><p>Cette version locale présente la maquette du site de l’ISEP Amadou Trawaré de Diamniadio. Les coordonnées affichées proviennent de cette maquette.</p></section><section id="confidentialite"><h2>Confidentialité</h2><p>La recherche s’effectue dans votre navigateur. Les liens de messagerie ouvrent votre application de courriel. Les liens externes ouvrent les services concernés.</p></section><section id="plan"><h2>Plan du site</h2><ul>{pages.map(p=><li key={p.key}><a href={pageLink(p)}>{p.label}</a></li>)}</ul></section></main>}
+

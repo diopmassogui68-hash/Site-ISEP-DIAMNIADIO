@@ -1,0 +1,77 @@
+import {pages} from './routes.js';
+
+const routes=[...pages,{key:'informations',path:'informations',label:'Informations'}];
+
+export function installNavigation(load, render) {
+  const base=new URL(document.baseURI);
+  const routeMap=new Map(routes.map(route=>[new URL(route.path ? route.path+'/' : './',base).pathname,route]));
+  const positions=new Map();
+  let currentId=history.state?.isepEntry || crypto.randomUUID();
+  let revision=0, transition;
+  history.replaceState({...history.state,isepEntry:currentId},'');
+  history.scrollRestoration='manual';
+  const save=()=>positions.set(currentId,scrollY);
+  window.addEventListener('scroll',save,{passive:true});
+
+  function resolve(url) {
+    if(url.origin!==base.origin)return;
+    return routeMap.get(url.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/'));
+  }
+  async function navigate(url,back=false) {
+    const route=resolve(url);
+    if(!route)return;
+    save();
+    const ticket=++revision;
+    transition?.skipTransition();
+    let data;
+    try {
+      data=await load(route.key);
+      if(data.content?.cover){
+        const cover=new Image();
+        cover.src=data.content.cover;
+        await Promise.race([cover.decode().catch(()=>{}),new Promise(r=>setTimeout(r,450))]);
+      }
+    }catch{if(ticket===revision)location.assign(url.href);return}
+    if(ticket!==revision)return;
+    const id=back?(history.state?.isepEntry||crypto.randomUUID()):crypto.randomUUID();
+    const y=back?positions.get(id):undefined;
+    function commit(){
+      if(ticket!==revision)return;
+      if(!back)history.pushState({isepEntry:id},'',url);
+      currentId=id;
+      document.title=route.label+' · ISEP Amadou Trawaré de Diamniadio';
+      document.documentElement.dataset.page=route.key;
+      delete document.documentElement.dataset.entrance;
+      window.scrollTo({top:y??0,behavior:'instant'});
+      render(route,data);
+      const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));
+      if(y==null && target)target.scrollIntoView({behavior:'instant'});
+      else window.scrollTo({top:y??0,behavior:'instant'});
+      const main=document.querySelector('main');
+      if(main){main.tabIndex=-1;main.focus({preventScroll:true})}
+    }
+    if(document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      transition=document.startViewTransition(commit);
+      transition.ready.catch(()=>{});
+    }else commit();
+  }
+  document.addEventListener('click',event=>{
+    const link=event.target.closest?.('a[href]');
+    if(!link || event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.hasAttribute('download') || link.target && link.target!=='_self')return;
+    const url=new URL(link.href);
+    if(!resolve(url))return;
+    event.preventDefault();
+    navigate(url);
+  });
+  window.addEventListener('popstate',()=>navigate(new URL(location.href),true));
+  window.addEventListener('isep:navigate',event=>{
+    const url=new URL(event.detail,base);
+    if(resolve(url)){event.preventDefault();navigate(url)}
+  });
+  return navigate;
+}
+
+export function followLink(href){
+  if(window.dispatchEvent(new CustomEvent('isep:navigate',{detail:href,cancelable:true})))location.assign(href);
+}
+

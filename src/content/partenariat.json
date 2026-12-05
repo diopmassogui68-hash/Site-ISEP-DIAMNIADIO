@@ -1,0 +1,386 @@
+{
+  "hero": [
+    {
+      "text": "Diamniadio, Ville du futur",
+      "size": 14
+    },
+    {
+      "text": "Ensemble pour former les talents de demain",
+      "size": 56
+    },
+    {
+      "text": "Nos partenariats favorisent l’innovation, les stages, l’alternance, la recherche appliquée et l’insertion professionnelle dans les secteurs du numérique et de l’automobile.",
+      "size": 18
+    },
+    {
+      "text": "Devenir partenaire",
+      "size": 16
+    },
+    {
+      "text": "Nous contacter",
+      "size": 16,
+      "href": "?page=contact"
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "RENTRÉE OCTOBRE 2026",
+        "size": 24
+      },
+      {
+        "text": "METHODE APC",
+        "size": 24
+      },
+      {
+        "text": "Taux d’Insertion 95%",
+        "size": 24
+      },
+      {
+        "text": "10 Filières",
+        "size": 24
+      },
+      {
+        "text": "2 Départements ​",
+        "size": 24
+      }
+    ],
+    [
+      {
+        "text": "L'Insertion Professionnelle au Cœur du Modèle",
+        "size": 16
+      },
+      {
+        "text": "Notre modèle pédagogique repose sur l'alternance et l'immersion totale. Chaque étudiant bénéficie d'un accompagnement personnalisé vers son premier emploi.",
+        "size": 16
+      },
+      {
+        "text": "Contrats Pro",
+        "size": 16
+      },
+      {
+        "text": "Accès exclusif aux offres de nos partenaires stratégiques.",
+        "size": 16
+      },
+      {
+        "text": "Mentorat",
+        "size": 16
+      },
+      {
+        "text": "Échanges directs avec des ingénieurs et cadres seniors.",
+        "size": 16
+      },
+      {
+        "text": "Consulter l'Annuaire Partenaires",
+        "size": 16
+      },
+      {
+        "image": "./assets/d7cc3323-22c4-4acf-9b09-18c98b221e02.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/3760aec0-a6c5-4ab2-a8ca-9e17c53bc3ad.png",
+        "width": 2048,
+        "height": 1230
+      },
+      {
+        "text": "98%",
+        "size": 16
+      },
+      {
+        "text": "Taux de satisfaction tuteurs",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Collaborations Stratégiques & Impact",
+        "size": 48
+      },
+      {
+        "text": "Nous collaborons avec des leaders mondiaux pour garantir que nos programmes d'ingénierie répondent aux standards internationaux et aux besoins locaux.",
+        "size": 18
+      },
+      {
+        "text": "Stages en immersion professionnelle",
+        "size": 16
+      },
+      {
+        "text": "Recrutement direct post-diplôme",
+        "size": 16
+      },
+      {
+        "text": "Conférences & Transfert de savoir",
+        "size": 16
+      },
+      {
+        "image": "./assets/4e4305e6-e81c-4a82-89c7-8a6d5b637de0.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/94af7a83-2123-432f-8e29-df001315dbb7.png",
+        "width": 1635,
+        "height": 2048
+      },
+      {
+        "text": "Centre de Recherche",
+        "size": 24
+      },
+      {
+        "text": "Développement de prototypes industriels.",
+        "size": 16
+      },
+      {
+        "image": "./assets/d7cc3323-22c4-4acf-9b09-18c98b221e02.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/7aa908fc-abc8-4b4e-b17f-0f56c8dfe9ee.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "150+ Entreprises",
+        "size": 24
+      },
+      {
+        "text": "Partenaires actifs pour le forum emploi annuel.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Vivre le partenariat",
+        "size": 48
+      },
+      {
+        "text": "Aperçu de nos moments forts avec le monde socio-économique.",
+        "size": 16
+      },
+      {
+        "text": "VOIR TOUT L'ALBUM",
+        "size": 16
+      },
+      {
+        "image": "./assets/4f1115cc-9ace-4679-bb4f-c2a9342e78fc.png",
+        "width": 2048,
+        "height": 1271
+      },
+      {
+        "image": "./assets/b0be7f2f-8b22-413d-9cb5-12cedba022a2.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/2a68b571-bdbd-4287-b835-3d29df0532be.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "SIGNATURE",
+        "size": 16
+      },
+      {
+        "image": "./assets/4927b7de-f3c7-4b89-9d79-e25ff6237a77.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "FORUM EMPLOI",
+        "size": 16
+      },
+      {
+        "image": "./assets/d7cc3323-22c4-4acf-9b09-18c98b221e02.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/a910713c-03f8-4935-bd3a-955145dcdbd5.png",
+        "width": 2048,
+        "height": 1398
+      },
+      {
+        "text": "WORKSHOP",
+        "size": 16
+      },
+      {
+        "text": "PLUS DE 200 ÉVÉNEMENTS PAR AN",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "L'impact sur nos talents",
+        "size": 48
+      },
+      {
+        "text": "Maimouna Diallo",
+        "size": 24
+      },
+      {
+        "text": "Diplômée Promotion 2023",
+        "size": 16
+      },
+      {
+        "text": "\"Grâce au partenariat avec SENELEC, j'ai pu réaliser mon stage de fin d'études sur un projet réel d'énergie renouvelable. Aujourd'hui, j'y occupe un poste d'ingénieure junior.\"",
+        "size": 18
+      },
+      {
+        "text": "RECRUTÉE PAR PARTENAIRE ENERGIE",
+        "size": 16
+      },
+      {
+        "text": "Omar Faye",
+        "size": 24
+      },
+      {
+        "text": "Directeur des Talents, Partner Auto",
+        "size": 16
+      },
+      {
+        "text": "\"Le niveau technique des étudiants de l'ISEP est remarquable. Ils sont opérationnels dès le premier jour, avec une culture de l'excellence qui correspond à nos attentes.\"",
+        "size": 18
+      },
+      {
+        "text": "PARTENAIRE AUTOMOBILE STRATÉGIQUE",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Collaborer avec nous",
+        "size": 48
+      },
+      {
+        "text": "Répondez à vos besoins en compétences et participez à l'écosystème technologique du Sénégal.",
+        "size": 16
+      },
+      {
+        "text": "TÉLÉPHONE",
+        "size": 12
+      },
+      {
+        "text": "+221 33 800 00 00",
+        "size": 16
+      },
+      {
+        "text": "EMAIL",
+        "size": 12
+      },
+      {
+        "text": "partenariats@isep.sn",
+        "size": 16
+      },
+      {
+        "image": "./assets/c7427d23-3f35-47dc-bff7-945d1751228b.png",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "text": "NOM DE L'ENTREPRISE",
+        "size": 10
+      },
+      {
+        "text": "Ex: Global Tech Sénégal",
+        "size": 16
+      },
+      {
+        "text": "SECTEUR D'ACTIVITÉ",
+        "size": 10
+      },
+      {
+        "text": "Automobile",
+        "size": 16
+      },
+      {
+        "text": "NOM DU CONTACT",
+        "size": 10
+      },
+      {
+        "text": "Prénom Nom",
+        "size": 16
+      },
+      {
+        "text": "EMAIL PROFESSIONNEL",
+        "size": 10
+      },
+      {
+        "text": "contact@entreprise.com",
+        "size": 16
+      },
+      {
+        "text": "VOTRE PROJET DE PARTENARIAT",
+        "size": 10
+      },
+      {
+        "text": "Décrivez comment vous souhaitez collaborer (stages, formation continue, recherche...)",
+        "size": 16
+      },
+      {
+        "text": "ENVOYER LA DEMANDE",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "image": "./assets/c7427d23-3f35-47dc-bff7-945d1751228b.png",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "text": "Construisons ensemble l’avenir des compétences au Sénégal",
+        "size": 48
+      },
+      {
+        "text": "DEVENIR PARTENAIRE",
+        "size": 16
+      },
+      {
+        "text": "CONTACTER L’ISEP",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Ils nous font confiance",
+        "size": 48
+      },
+      {
+        "text": "Énergie",
+        "size": 16
+      },
+      {
+        "text": "Leader régional des solutions énergétiques durables.",
+        "size": 16
+      },
+      {
+        "text": "Télécoms",
+        "size": 16
+      },
+      {
+        "text": "Accélérateur de transformation digitale au Sénégal.",
+        "size": 16
+      },
+      {
+        "text": "Automobile",
+        "size": 16
+      },
+      {
+        "text": "Expert en ingénierie et maintenance motorisée.",
+        "size": 16
+      },
+      {
+        "text": "Industrie",
+        "size": 16
+      },
+      {
+        "text": "Soutien technique pour le développement industriel.",
+        "size": 16
+      }
+    ]
+  ],
+  "cover": "./assets/dd6490ec-ad6f-411b-8202-1634e212f491.png"
+}

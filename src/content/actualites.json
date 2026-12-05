@@ -1,0 +1,184 @@
+{
+  "hero": [
+    {
+      "text": "JOURNAL DE L'EXCELLENCE",
+      "size": 14
+    },
+    {
+      "text": "Actualités & Événements du Campus",
+      "size": 56
+    },
+    {
+      "text": "Suivez la vie de l'ISEP-AT Diamniadio : des innovations pédagogiques aux réussites de nos étudiants, en passant par nos partenariats industriels stratégiques.",
+      "size": 18
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Toutes",
+        "size": 12
+      },
+      {
+        "text": "Événements",
+        "size": 12
+      },
+      {
+        "text": "Annonces",
+        "size": 12
+      },
+      {
+        "text": "Partenariats",
+        "size": 12
+      },
+      {
+        "text": "Réussite Étudiante",
+        "size": 12
+      }
+    ],
+    [
+      {
+        "image": "./assets/16cff73f-2e3b-413f-8ff9-4d85f7a9ae8f.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "ÉVÉNEMENT",
+        "size": 10
+      },
+      {
+        "text": "Inauguration du nouveau Laboratoire d'Intelligence Artificielle de Diamniadio",
+        "size": 32
+      },
+      {
+        "text": "Une étape majeure pour l'ISEP-AT dans la formation des futurs experts en data science au Sénégal.",
+        "size": 16
+      },
+      {
+        "image": "./assets/b4c4a411-d123-4a2e-aa49-b791a1d3c913.png",
+        "width": 2048,
+        "height": 1099
+      },
+      {
+        "text": "Partenariats",
+        "size": 12
+      },
+      {
+        "text": "Signature d'une convention avec DP World Dakar",
+        "size": 24
+      },
+      {
+        "text": "Ouverture de 50 stages d'excellence pour nos techniciens en logistique portuaire.",
+        "size": 16
+      },
+      {
+        "text": "12 Mars 2024",
+        "size": 12
+      },
+      {
+        "image": "./assets/fb8fc0e8-9cb9-470c-9257-f4191b65107a.png",
+        "width": 1741,
+        "height": 2048
+      },
+      {
+        "text": "Réussite Étudiante",
+        "size": 12
+      },
+      {
+        "text": "Portrait : Awa Diop, Major de promotion 2023",
+        "size": 24
+      },
+      {
+        "text": "Découvrez le parcours inspirant de notre diplômée en Agroalimentaire désormais…",
+        "size": 16
+      },
+      {
+        "text": "08 Mars 2024",
+        "size": 12
+      },
+      {
+        "image": "./assets/c6c77748-029f-4623-a621-8072aa728126.png",
+        "width": 2048,
+        "height": 1235
+      },
+      {
+        "text": "Annonces",
+        "size": 12
+      },
+      {
+        "text": "Conférence : Le Futur de l'Agrotech au Sahel",
+        "size": 24
+      },
+      {
+        "text": "L'ISEP-AT accueille le sommet régional sur l'innovation rurale et la résilience…",
+        "size": 16
+      },
+      {
+        "text": "01 Mars 2024",
+        "size": 12
+      },
+      {
+        "image": "./assets/f65c945e-46b9-4c83-aa21-8b06178e0520.png",
+        "width": 2048,
+        "height": 1446
+      },
+      {
+        "text": "Événements",
+        "size": 12
+      },
+      {
+        "text": "Hackathon National : Solutions Digitales 2024",
+        "size": 24
+      },
+      {
+        "text": "Trois jours d'innovation intense où nos étudiants ont relevé des défis du monde…",
+        "size": 16
+      },
+      {
+        "text": "25 Février 2024",
+        "size": 12
+      }
+    ],
+    [
+      {
+        "text": "1",
+        "size": 14
+      },
+      {
+        "text": "2",
+        "size": 14
+      },
+      {
+        "text": "3",
+        "size": 14
+      },
+      {
+        "text": "...",
+        "size": 16
+      },
+      {
+        "text": "10",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Restez informé de nos actualités",
+        "size": 32
+      },
+      {
+        "text": "Inscrivez-vous à notre newsletter mensuelle pour ne rien manquer de la vie du campus et des opportunités professionnelles.",
+        "size": 18
+      },
+      {
+        "text": "Votre adresse email",
+        "size": 16
+      },
+      {
+        "text": "S'abonner",
+        "size": 14
+      }
+    ]
+  ],
+  "cover": "./assets/17dd3d41-fdea-40e6-a3eb-0734b28641f6.png"
+}

@@ -1,0 +1,241 @@
+{
+  "hero": [
+    {
+      "text": "PÔLE AUTOMOBILE",
+      "size": 14
+    },
+    {
+      "text": "Carrosserie & Peinture Automobile",
+      "size": 64
+    },
+    {
+      "text": "Une formation professionnalisante spécialisée dans la réparation, la peinture et la finition des véhicules modernes au sein de l'ISEP Diamniadio.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Excellence Pédagogique",
+        "size": 48
+      },
+      {
+        "text": "Notre programme allie théorie rigoureuse et pratique intensive pour former les futurs leaders de la maintenance esthétique automobile.",
+        "size": 18
+      },
+      {
+        "text": "Pédagogie Active",
+        "size": 24
+      },
+      {
+        "text": "Apprentissage par projet simulant des situations réelles d'atelier industriel.",
+        "size": 16
+      },
+      {
+        "text": "Réparation High-Tech",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise des techniques de débosselage et de restructuration châssis.",
+        "size": 16
+      },
+      {
+        "text": "Peinture & Finition",
+        "size": 24
+      },
+      {
+        "text": "Utilisation des dernières technologies de colorimétrie et d'application.",
+        "size": 16
+      },
+      {
+        "text": "Employabilité",
+        "size": 24
+      },
+      {
+        "text": "Un réseau de partenaires industriels pour une insertion immédiate.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Compétences Métiers",
+        "size": 48
+      },
+      {
+        "text": "Préparation de surface",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise du ponçage, masticage et apprêtage robotisé.",
+        "size": 16
+      },
+      {
+        "text": "Soudage & Assemblage",
+        "size": 24
+      },
+      {
+        "text": "Techniques avancées de soudure par points et brasage.",
+        "size": 16
+      },
+      {
+        "text": "Contrôle Qualité",
+        "size": 24
+      },
+      {
+        "text": "Vérification de la conformité et des finitions premium.",
+        "size": 16
+      },
+      {
+        "image": "./assets/8c129cfd-c3d5-43ce-a969-a8c35f23728a.png",
+        "width": 2048,
+        "height": 1365
+      },
+      {
+        "text": "Atelier Certifié Diamniadio",
+        "size": 16
+      },
+      {
+        "text": "Équipements de pointe conformes aux standards européens.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Cursus Académique",
+        "size": 64
+      },
+      {
+        "text": "SEMESTRE 01",
+        "size": 14
+      },
+      {
+        "text": "Bases & Fondations",
+        "size": 32
+      },
+      {
+        "text": "Électricité générale, électronique analogique de base et introduction aux outils de mesure (Multimètres, alimentations stabilisées).",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 02",
+        "size": 14
+      },
+      {
+        "text": "Systèmes & Diagnostic",
+        "size": 32
+      },
+      {
+        "text": "Étude des capteurs/actionneurs et méthodologies de recherche de pannes sur bancs d'essais réels.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 03",
+        "size": 14
+      },
+      {
+        "text": "Injection & CAN Bus",
+        "size": 32
+      },
+      {
+        "text": "Réseaux multiplexés complexes et programmation des stratégies d'injection électronique.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 04",
+        "size": 14
+      },
+      {
+        "text": "Projet Pro & Stage",
+        "size": 32
+      },
+      {
+        "text": "Immersion en entreprise de 4 mois et soutenance d'un projet de fin d'études technologique.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Infrastructures de Pointe",
+        "size": 48
+      },
+      {
+        "text": "Cabines de Peinture Pressurisées",
+        "size": 16
+      },
+      {
+        "text": "Pistolets Haute Précision",
+        "size": 16
+      },
+      {
+        "text": "Bancs de Redressage Laser",
+        "size": 16
+      },
+      {
+        "text": "Laboratoires de Colorimétrie",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés Professionnels",
+        "size": 48
+      },
+      {
+        "text": "Technicien Électronique",
+        "size": 24
+      },
+      {
+        "text": "Expert en maintenance et réparation des calculateurs de bord.",
+        "size": 16
+      },
+      {
+        "text": "Diagnosticien",
+        "size": 24
+      },
+      {
+        "text": "Spécialiste de la détection de pannes complexes multiplexées.",
+        "size": 16
+      },
+      {
+        "text": "Spécialiste Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Intégrateur de nouvelles technologies et ADAS embarqués.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/8d25d718-8944-497a-9028-d48e7249dfd5.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/d02450f7-a8e9-4d7d-8f2b-238abda2a83e.png"
+}

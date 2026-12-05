@@ -1,0 +1,290 @@
+{
+  "hero": [
+    {
+      "text": "EXPERTISE TECHNOLOGIQUE",
+      "size": 12
+    },
+    {
+      "text": "Développement Back-End",
+      "size": 64
+    },
+    {
+      "text": "Maîtrisez l'architecture, la sécurité et la gouvernance des écosystèmes de données modernes au sein d'une institution d'excellence.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Développement et Architecture Serveur",
+        "size": 36
+      },
+      {
+        "text": "Le programme Développement Back-End (DBE) de l’ISEP forme des spécialistes capables de créer les systèmes qui assurent la fiabilité des applications numériques. Les étudiants apprennent à structurer des données, développer des services sécurisés et déployer des solutions performantes, de la base de données jusqu’au Cloud.",
+        "size": 18
+      },
+      {
+        "text": "95%",
+        "size": 36
+      },
+      {
+        "text": "TAUX D'INSERTION",
+        "size": 14
+      },
+      {
+        "text": "12+",
+        "size": 36
+      },
+      {
+        "text": "PROJETS RÉELS",
+        "size": 14
+      },
+      {
+        "image": "./assets/dce951d9-078b-4cdc-a977-257fb2f5a24c.png",
+        "width": 2048,
+        "height": 1070
+      }
+    ],
+    [
+      {
+        "text": "Compétences Développées",
+        "size": 36
+      },
+      {
+        "text": "Développement Back-End Avancé",
+        "size": 24
+      },
+      {
+        "text": "Expertise complète en développement d’interfaces modernes, optimisation des performances front-end et expérience utilisateur responsive.",
+        "size": 16
+      },
+      {
+        "text": "PHP",
+        "size": 12
+      },
+      {
+        "text": "Node.js",
+        "size": 12
+      },
+      {
+        "text": "Optimisation",
+        "size": 12
+      },
+      {
+        "text": "Cloud Back-End Development",
+        "size": 20
+      },
+      {
+        "text": "Architecture et déploiement Front-End cloud-native",
+        "size": 14
+      },
+      {
+        "text": "Node.js",
+        "size": 24
+      },
+      {
+        "text": "Conception de services serveur modernes, création d’API scalables et gestion efficace des échanges de données pour des applications rapides et robustes.",
+        "size": 16
+      },
+      {
+        "text": "Monitoring des performances back-end",
+        "size": 24
+      },
+      {
+        "text": "Surveillance en temps réel des services et serveurs.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Parcours Académique",
+        "size": 32
+      },
+      {
+        "text": "Semestre 1",
+        "size": 24
+      },
+      {
+        "text": "Fondamentaux des systèmes et réseaux informatiques.",
+        "size": 16
+      },
+      {
+        "text": "• Architecture des ordinateurs",
+        "size": 14
+      },
+      {
+        "text": "• Protocoles TCP/IP & Routage",
+        "size": 14
+      },
+      {
+        "text": "1",
+        "size": 16
+      },
+      {
+        "text": "Semestre 2",
+        "size": 24
+      },
+      {
+        "text": "JavaScript Avancé Node.js Essentials SQL & Modélisation",
+        "size": 16
+      },
+      {
+        "text": "2",
+        "size": 16
+      },
+      {
+        "text": "Semestre 3",
+        "size": 24
+      },
+      {
+        "text": "Framework Express.js JWT & Sécurité PostgreSQL Performance",
+        "size": 16
+      },
+      {
+        "text": "• Ecosystème",
+        "size": 14
+      },
+      {
+        "text": "• Infrastructure",
+        "size": 14
+      },
+      {
+        "text": "3",
+        "size": 16
+      },
+      {
+        "text": "• Projet de Fin d'Études",
+        "size": 14
+      },
+      {
+        "text": "• Stage Professionnel (1 mois)",
+        "size": 14
+      },
+      {
+        "text": "Semestre 4",
+        "size": 24
+      },
+      {
+        "text": "Projet Professionnel & Stage de fin d'études en entreprise.",
+        "size": 16
+      },
+      {
+        "text": "4",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Stack Technologique",
+        "size": 48
+      },
+      {
+        "text": "Node.js",
+        "size": 16
+      },
+      {
+        "text": "MongoDB",
+        "size": 16
+      },
+      {
+        "text": "Docker",
+        "size": 16
+      },
+      {
+        "text": "JavaScript",
+        "size": 16
+      },
+      {
+        "text": "Firebase",
+        "size": 16
+      },
+      {
+        "text": "PostgreSQL",
+        "size": 16
+      },
+      {
+        "text": "Django",
+        "size": 16
+      },
+      {
+        "text": "MySQL",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés de Carrière",
+        "size": 48
+      },
+      {
+        "text": "Développeur Back-End",
+        "size": 24
+      },
+      {
+        "text": "Concevoir les structures logicielles au cœur des applications métiers.",
+        "size": 16
+      },
+      {
+        "text": "Ingénieur Cloud",
+        "size": 24
+      },
+      {
+        "text": "Gérer et optimiser les infrastructures dématérialisées à grande échelle.",
+        "size": 16
+      },
+      {
+        "text": "Architecte API",
+        "size": 24
+      },
+      {
+        "text": "Standardiser les échanges de données entre services hétérogènes.",
+        "size": 16
+      },
+      {
+        "image": "./assets/75ae348a-0fe6-4358-bc4f-f3b5e581c853.png",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "text": "\"L'ISEP m'a donné les clés pour intégrer une Fintech dès ma sortie d'études grâce à la formation orientée micro-services.\"",
+        "size": 18
+      },
+      {
+        "text": "Massouda dieng — APD 2023",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/f567e4a8-23c4-4dbf-9425-b58a8b81fc0b.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/6a38b91d-9dd0-4026-bb41-bd9d46eac8f6.png"
+}

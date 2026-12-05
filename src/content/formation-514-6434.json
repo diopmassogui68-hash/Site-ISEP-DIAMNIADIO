@@ -1,0 +1,251 @@
+{
+  "hero": [
+    {
+      "text": "PÔLE AUTOMOBILE",
+      "size": 14
+    },
+    {
+      "text": "Electromécanique Automobile",
+      "size": 64
+    },
+    {
+      "text": "Une formation professionnalisante spécialisée dans la maintenance, le diagnostic, la réparation des systèmes mécaniques, électriques et électroniques des véhicules modernes au sein de l’ISEP Diamniadio.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Excellence Pédagogique",
+        "size": 48
+      },
+      {
+        "text": "Notre programme allie théorie et pratique pour former des professionnels compétents en maintenance et diagnostic automobile.",
+        "size": 18
+      },
+      {
+        "text": "Systèmes Électriques",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise des systèmes électriques et de l'architecture électrique des véhicules.",
+        "size": 16
+      },
+      {
+        "text": "Mécanique Automobile",
+        "size": 24
+      },
+      {
+        "text": "Diagnostic et réparation des principaux systèmes mécaniques du véhicule.",
+        "size": 16
+      },
+      {
+        "text": "Diagnostic Électronique",
+        "size": 24
+      },
+      {
+        "text": "Utilisation des outils de diagnostic pour identifier les pannes électroniques.",
+        "size": 16
+      },
+      {
+        "text": "Employabilité",
+        "size": 24
+      },
+      {
+        "text": "Un réseau de partenaires industriels pour une insertion immédiate.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Compétences Métiers",
+        "size": 48
+      },
+      {
+        "text": "Maintenance Automobile",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise de l'entretien et de la réparation des véhicules modernes.",
+        "size": 16
+      },
+      {
+        "text": "Électricité & Électronique",
+        "size": 24
+      },
+      {
+        "text": "Diagnostic et intervention sur les systèmes électriques",
+        "size": 16
+      },
+      {
+        "text": "Diagnostic Automobile",
+        "size": 24
+      },
+      {
+        "text": "Utilisation des outils de diagnostic pour identifier les pannes",
+        "size": 16
+      },
+      {
+        "image": "./assets/8ce5933c-a25d-48c9-9d7b-d594acd67c0b.png",
+        "width": 65536,
+        "height": 4292542596
+      },
+      {
+        "image": "./assets/fc3a53f8-72b3-4aee-9df7-bcdd227fc426.png",
+        "width": 2048,
+        "height": 1192
+      },
+      {
+        "image": "./assets/1be9f6b2-a0b3-4b8b-899a-bd71103e7d21.png",
+        "width": 2048,
+        "height": 1493
+      },
+      {
+        "text": "Des équipements modernes",
+        "size": 16
+      },
+      {
+        "text": "pour une formation pratique adaptée aux exigences du secteur automobile.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Cursus Académique",
+        "size": 64
+      },
+      {
+        "text": "SEMESTRE 01",
+        "size": 14
+      },
+      {
+        "text": "Fondamentaux de l’Automobile",
+        "size": 32
+      },
+      {
+        "text": "Bases de la mécanique, de l’électricité automobile et découverte des outils de diagnostic.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 02",
+        "size": 14
+      },
+      {
+        "text": "Maintenance & Diagnostic",
+        "size": 32
+      },
+      {
+        "text": "Entretien des véhicules et recherche de pannes sur les systèmes mécaniques et électriques.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 03",
+        "size": 14
+      },
+      {
+        "text": "Électronique Automobile",
+        "size": 32
+      },
+      {
+        "text": "Étude des systèmes électroniques, capteurs, calculateurs et réseaux de communication automobile.",
+        "size": 16
+      },
+      {
+        "text": "SEMESTRE 04",
+        "size": 14
+      },
+      {
+        "text": "Projet Pro & Stage",
+        "size": 32
+      },
+      {
+        "text": "Immersion en entreprise de 4 mois et soutenance d'un projet de fin d'études technologique.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Infrastructures de Pointe",
+        "size": 48
+      },
+      {
+        "text": "Ateliers de diagnostic automobile",
+        "size": 16
+      },
+      {
+        "text": "électricité",
+        "size": 16
+      },
+      {
+        "text": "Ateliers de climatisation automobile",
+        "size": 16
+      },
+      {
+        "text": "Laboratoires de systèmes embarqués",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés Professionnels",
+        "size": 48
+      },
+      {
+        "text": "Électromécanicien Automobile",
+        "size": 24
+      },
+      {
+        "text": "Diagnostiquer et réparer les systèmes mécaniques , électriques et électroniques",
+        "size": 16
+      },
+      {
+        "text": "Diagnosticien",
+        "size": 24
+      },
+      {
+        "text": "Spécialiste de la détection de pannes complexes multiplexées.",
+        "size": 16
+      },
+      {
+        "text": "Spécialiste Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Intégrateur de nouvelles technologies et ADAS embarqués.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l’EMA ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/979ae9c0-8af7-41d9-88fe-323e673fbeb7.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/a5810837-7ffb-46a7-a288-c4ef99c94e99.png"
+}

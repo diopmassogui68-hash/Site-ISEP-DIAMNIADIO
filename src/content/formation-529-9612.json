@@ -1,0 +1,333 @@
+{
+  "hero": [
+    {
+      "text": "EXPERTISE TECHNOLOGIQUE",
+      "size": 12
+    },
+    {
+      "text": "Administration Systèmes, Sécurité & Cloud",
+      "size": 64
+    },
+    {
+      "text": "Une formation professionnalisante spécialisée dans les infrastructures numériques, la cybersécurité et le cloud computing moderne au cœur du pôle technologique de Diamniadio.",
+      "size": 18
+    },
+    {
+      "text": "Découvrir le programme",
+      "size": 14
+    },
+    {
+      "text": "Postuler maintenant",
+      "size": 14
+    }
+  ],
+  "sections": [
+    [
+      {
+        "text": "Objectifs Pédagogiques",
+        "size": 32
+      },
+      {
+        "text": "Conçu pour répondre aux exigences des infrastructures critiques, ce programme fusionne rigueur académique et expertise technique industrielle.",
+        "size": 16
+      },
+      {
+        "text": "95%",
+        "size": 32
+      },
+      {
+        "text": "Insertion",
+        "size": 12
+      },
+      {
+        "text": "400h+",
+        "size": 32
+      },
+      {
+        "text": "Lab Work",
+        "size": 12
+      },
+      {
+        "text": "Admin Systèmes",
+        "size": 24
+      },
+      {
+        "text": "Maîtrise complète des environnements Linux et serveurs critiques.",
+        "size": 16
+      },
+      {
+        "text": "Cybersécurité",
+        "size": 24
+      },
+      {
+        "text": "Protection des actifs numériques et audits de sécurité avancés.",
+        "size": 16
+      },
+      {
+        "text": "Cloud Computing",
+        "size": 24
+      },
+      {
+        "text": "Déploiement et gestion d'architectures AWS et Azure.",
+        "size": 16
+      },
+      {
+        "text": "Virtualisation",
+        "size": 24
+      },
+      {
+        "text": "Optimisation des ressources via Docker et Kubernetes.",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Compétences Métiers",
+        "size": 32
+      },
+      {
+        "text": "Sécurité Réseau",
+        "size": 24
+      },
+      {
+        "text": "Firewalls, VPN, IPS/IDS et sécurisation des protocoles de communication.",
+        "size": 16
+      },
+      {
+        "text": "Cloud Native",
+        "size": 24
+      },
+      {
+        "text": "Orchestration Kubernetes",
+        "size": 16
+      },
+      {
+        "text": "CI/CD Pipelines",
+        "size": 16
+      },
+      {
+        "text": "Infrastructure as Code (Terraform)",
+        "size": 16
+      },
+      {
+        "text": "Analyse Cyber & Forensic",
+        "size": 24
+      },
+      {
+        "text": "Investigation numérique post-incident et gestion des vulnérabilités.",
+        "size": 16
+      },
+      {
+        "text": "Infrastructures Hybrides",
+        "size": 24
+      },
+      {
+        "text": "Administration Linux",
+        "size": 12
+      },
+      {
+        "text": "Windows Server",
+        "size": 12
+      },
+      {
+        "text": "AD & LDAP",
+        "size": 12
+      },
+      {
+        "text": "Monitoring (Zabbix/Prometheus)",
+        "size": 12
+      }
+    ],
+    [
+      {
+        "text": "Parcours Académique",
+        "size": 32
+      },
+      {
+        "text": "Semestre 1",
+        "size": 24
+      },
+      {
+        "text": "Fondamentaux des systèmes et réseaux informatiques.",
+        "size": 16
+      },
+      {
+        "text": "• Architecture des ordinateurs",
+        "size": 14
+      },
+      {
+        "text": "• Protocoles TCP/IP & Routage",
+        "size": 14
+      },
+      {
+        "text": "1",
+        "size": 16
+      },
+      {
+        "text": "• Linux Advanced Admin",
+        "size": 14
+      },
+      {
+        "text": "• VMware & Hyper-V Essentials",
+        "size": 14
+      },
+      {
+        "text": "Semestre 2",
+        "size": 24
+      },
+      {
+        "text": "Administration Linux & Virtualisation.",
+        "size": 16
+      },
+      {
+        "text": "2",
+        "size": 16
+      },
+      {
+        "text": "Semestre 3",
+        "size": 24
+      },
+      {
+        "text": "Cloud, Kubernetes & Cybersécurité.",
+        "size": 16
+      },
+      {
+        "text": "• Cloud Architect (AWS/Azure)",
+        "size": 14
+      },
+      {
+        "text": "• Ethical Hacking & Pentest",
+        "size": 14
+      },
+      {
+        "text": "3",
+        "size": 16
+      },
+      {
+        "text": "• Projet de Fin d'Études",
+        "size": 14
+      },
+      {
+        "text": "• Stage Professionnel (6 mois)",
+        "size": 14
+      },
+      {
+        "text": "Semestre 4",
+        "size": 24
+      },
+      {
+        "text": "Projet Professionnel & Stage.",
+        "size": 16
+      },
+      {
+        "text": "4",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Stack Technologique",
+        "size": 48
+      },
+      {
+        "text": "React.js",
+        "size": 16
+      },
+      {
+        "text": "Tailwind CSS",
+        "size": 16
+      },
+      {
+        "text": "Figma",
+        "size": 16
+      },
+      {
+        "text": "Flutter",
+        "size": 16
+      },
+      {
+        "text": "TypeScript",
+        "size": 16
+      },
+      {
+        "text": "Next.js",
+        "size": 16
+      },
+      {
+        "text": "Node.js",
+        "size": 16
+      },
+      {
+        "text": "Three.js",
+        "size": 16
+      }
+    ],
+    [
+      {
+        "text": "Débouchés de Carrière",
+        "size": 48
+      },
+      {
+        "text": "Développeur Back-End",
+        "size": 24
+      },
+      {
+        "text": "Concevoir les structures logicielles au cœur des applications métiers.",
+        "size": 16
+      },
+      {
+        "text": "Ingénieur Cloud",
+        "size": 24
+      },
+      {
+        "text": "Gérer et optimiser les infrastructures dématérialisées à grande échelle.",
+        "size": 16
+      },
+      {
+        "text": "Architecte API",
+        "size": 24
+      },
+      {
+        "text": "Standardiser les échanges de données entre services hétérogènes.",
+        "size": 16
+      },
+      {
+        "image": "./assets/178c82c3-d5fb-4abe-83b0-836c9fa21979.png",
+        "width": 1365,
+        "height": 2048
+      },
+      {
+        "text": "\"L'ISEP m'a donné les clés pour intégrer une Fintech dès ma sortie d'études grâce à la formation orientée micro-services.\"",
+        "size": 18
+      },
+      {
+        "text": "Massouda dieng — APD 2023",
+        "size": 14
+      }
+    ],
+    [
+      {
+        "text": "Questions fréquentes",
+        "size": 48
+      },
+      {
+        "text": "Quels sont les prérequis pour intégrer l'APD ?",
+        "size": 16
+      },
+      {
+        "text": "La formation est-elle disponible en alternance ?",
+        "size": 16
+      },
+      {
+        "text": "Quels diplômes sont délivrés ?",
+        "size": 16
+      },
+      {
+        "image": "./assets/03159b6a-4696-4470-8129-a45f4117d3a0.png",
+        "width": 612,
+        "height": 407
+      }
+    ]
+  ],
+  "cover": "./assets/12a6bcdd-d37f-45e2-bae7-77f3c63371b6.png"
+}
