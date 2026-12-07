@@ -1,4 +1,5 @@
 import CampusFigures from './CampusFigures.jsx';
+import EcosystemSection from './EcosystemSection.jsx';
 import CampusStrip from './CampusStrip.jsx';
 import {sitePath} from './routes.js';
 const imgBackground = "./assets/ad2591a3-8324-4b91-b744-a17435266fc6.png";
@@ -680,100 +681,7 @@ export default function Acceuil() {
           </div>
         </div>
       </div>
-      <div className="absolute content-stretch flex gap-[119px] items-center left-[70px] top-[3222px]" data-node-id="495:6526">
-        <div className="content-stretch flex flex-col gap-[22.8px] items-start relative shrink-0 w-[590.5px]" data-node-id="495:6527" data-name="Container">
-          <div className="border-[#7c572e] border-l-4 border-solid content-stretch flex items-center justify-center pl-[23px] pr-[19px] py-[6px] relative shrink-0" data-node-id="495:6528" data-name="Heading 5">
-            <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-bold justify-center leading-[0] relative shrink-0 text-[#321607] text-[32px] w-[621px]" data-node-id="495:6529">
-              <p className="leading-[38.4px] mb-0">{`Un écosystème d'apprentissage de`}</p>
-              <p className="leading-[38.4px]">classe mondiale</p>
-            </div>
-          </div>
-          <div className="content-stretch flex flex-col items-start pb-[0.59px] relative shrink-0 w-full" data-node-id="495:6530" data-name="Container">
-            <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-normal justify-center leading-[0] relative shrink-0 text-[#51443f] text-[18px] w-full" data-node-id="495:6531">
-              <p className="leading-[28.8px] mb-0">Situé au cœur du pôle urbain de Diamniadio, notre campus offre</p>
-              <p className="leading-[28.8px] mb-0">des infrastructures à la pointe de la technologie. Chaque espace</p>
-              <p className="leading-[28.8px]">{`est conçu pour stimuler l'intelligence collective et la créativité.`}</p>
-            </div>
-          </div>
-          <div className="h-[378px] relative shrink-0 w-full" data-node-id="495:6532" data-name="Container">
-            <div className="absolute bg-white border border-[var(--color,#4b2a1a)] border-solid content-stretch drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25),0px_1px_1px_rgba(0,0,0,0.05)] flex flex-col gap-[8px] h-[238px] items-start left-[307.25px] p-[25px] right-0 rounded-[16px] top-[17.2px]" data-node-id="495:6533" data-name="Background+Border+Shadow">
-              <div className="h-[24px] relative shrink-0 w-[30px]" data-node-id="495:6534" data-name="Icon">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon1} />
-              </div>
-              <div className="relative shrink-0 w-full" data-node-id="495:6535" data-name="Heading 3">
-                <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] relative size-full">
-                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-semibold justify-center leading-[0] relative shrink-0 text-[#321607] text-[24px] w-full" data-node-id="495:6536">
-                    <p className="leading-[31.2px] mb-0">Salles</p>
-                    <p className="leading-[31.2px]">Intelligentes</p>
-                  </div>
-                </div>
-              </div>
-              <div className="relative shrink-0 w-full" data-node-id="495:6537" data-name="Container">
-                <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-                  <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-normal justify-center leading-[0] relative shrink-0 text-[#51443f] text-[16px] w-full" data-node-id="495:6538">
-                    <p className="leading-[25.6px] mb-0">Équipements interactifs de</p>
-                    <p className="leading-[25.6px] mb-0">dernière génération pour</p>
-                    <p className="leading-[25.6px]">un apprentissage hybride.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="absolute bg-white border border-[var(--color,#4b2a1a)] border-solid content-stretch drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25),0px_1px_1px_rgba(0,0,0,0.05)] flex flex-col gap-[8px] h-[238px] items-start left-0 p-[25px] right-[307.5px] rounded-[16px] top-[16.81px]" data-node-id="495:6539" data-name="Background+Border+Shadow">
-              <div className="h-[18px] relative shrink-0 w-[36px]" data-node-id="495:6540" data-name="Icon">
-                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon2} />
-              </div>
-              <div className="relative shrink-0 w-full" data-node-id="495:6541" data-name="Heading 3">
-                <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] relative size-full">
-                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-semibold justify-center leading-[0] relative shrink-0 text-[#321607] text-[24px] w-full" data-node-id="495:6542">
-                    <p className="leading-[31.2px] mb-0">Espaces</p>
-                    <p className="leading-[31.2px]">Collaboratifs</p>
-                  </div>
-                </div>
-              </div>
-              <div className="relative shrink-0 w-full" data-node-id="495:6543" data-name="Container">
-                <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-                  <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-normal justify-center leading-[0] relative shrink-0 text-[#51443f] text-[16px] w-full" data-node-id="495:6544">
-                    <p className="leading-[25.6px] mb-0">Des zones de co-working</p>
-                    <p className="leading-[25.6px] mb-0">flexibles pour vos projets</p>
-                    <p className="leading-[25.6px]">de groupe et startups.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="absolute flex h-[60px] items-center justify-center left-0 top-[318.13px] w-[234px]" data-node-id="495:6545">
-              <div className="flex-none scale-x-95 scale-y-95">
-                <a className="bg-[var(--color-3,#c89a6b)] content-stretch cursor-pointer drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25)] flex flex-col h-[63.158px] items-center justify-center px-[32px] py-[12px] relative rounded-[30px] w-[246.316px]" data-name="Button">
-                  <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-bold justify-center leading-[0] relative shrink-0 text-[20px] text-center text-white whitespace-nowrap" data-node-id="I495:6545;30:660">
-                    <p className="leading-[24px]">En Savoir +</p>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="content-stretch flex flex-col items-start relative shrink-0 w-[590.5px]" data-node-id="495:6546" data-name="Container">
-          <div className="bg-[rgba(255,255,255,0)] content-stretch flex flex-col items-start justify-center overflow-clip relative rounded-[24px] shadow-[0px_25px_50px_-12px_rgba(0,0,0,0.25)] shrink-0 w-full" data-node-id="495:6547" data-name="Overlay+Shadow">
-            <div className="h-[364.915px] relative shrink-0 w-[588px]" data-node-id="495:6548" data-name="image 3">
-              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage3} />
-            </div>
-          </div>
-          <div className="absolute bottom-[-40.09px] content-stretch flex flex-col items-start left-[-40px] p-[32px] rounded-[24px]" data-node-id="495:6549" data-name="Background">
-            <div className="absolute bg-[var(--maron-leger,#4b2a1a)] inset-[0_0.44px_0.2px_0] rounded-[24px] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]" data-node-id="495:6550" data-name="Overlay+Shadow" />
-            <div className="content-stretch flex flex-col gap-[4px] items-start relative shrink-0" data-node-id="495:6551" data-name="Container">
-              <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="495:6552" data-name="Container">
-                <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-bold justify-center leading-[0] relative shrink-0 text-[36px] text-white whitespace-nowrap" data-node-id="495:6553">
-                  <p className="leading-[40px]">5000 m²</p>
-                </div>
-              </div>
-              <div className="content-stretch flex flex-col items-start opacity-80 relative shrink-0 w-full" data-node-id="495:6554" data-name="Container">
-                <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-white tracking-[0.7px] uppercase whitespace-nowrap" data-node-id="495:6555">
-                  <p className="leading-[16.8px]">{`DÉDIÉ À L'INNOVATION`}</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <EcosystemSection/>
       <div className="absolute content-stretch flex flex-col gap-[27px] items-start left-[70px] max-w-[1280px] pl-[2px] right-[90px] top-[2365px]" data-node-id="495:6556" data-name="Container">
         <div className="border-[#7c572e] border-l-4 border-solid content-stretch flex items-center justify-center pl-[23px] pr-[19px] relative shrink-0" data-node-id="495:6557" data-name="Heading 3">
           <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-bold justify-center leading-[0] relative shrink-0 text-[#321607] text-[32px] whitespace-nowrap" data-node-id="495:6558">

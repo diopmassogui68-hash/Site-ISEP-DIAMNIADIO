@@ -3,6 +3,7 @@ import {sitePath} from './routes.js';
 import {courses,courseNames} from './SiteChrome.jsx';
 import {pages,pageLink} from './routes.js';
 import MessageForm from './MessageForm.jsx';
+import Icon,{iconNames} from './Icon.jsx';
 export function linkFor(item){
  const legacy=item.href?.match(/page=([^&]+)/)?.[1];
  const course=courses.find(p=>new RegExp('\\b'+p.label+'\\b','i').test(item.text||''));
@@ -26,6 +27,7 @@ function Item({item,hero=false,current}){
  if(item.form)return <MessageForm admission={item.form==='admissions'}/>;
  if(item.image?.endsWith('9aeb95da-83f4-4031-94e6-7448586e3e37.png'))return <figure className="graduation-panorama" data-composed-section=""><img src={item.image} alt="Promotion de l’ISEP lors de la remise des diplômes" width="2048" height="1418"/></figure>;
  if(item.image)return <figure className="motion-photo"><img className="article-image" alt="" loading="lazy" width={item.width} height={item.height} src={item.image}/></figure>;
+ if(iconNames.includes(item.text))return <span className="compact-icon"><Icon name={item.text} size={48}/></span>;
  if(hero&&item.size>=32)return <h1>{item.text}</h1>;
  const url=/^découvrir le programme$/i.test(item.text)?pageLink(current)+'#programme':linkFor(item);
  if(url)return <a className="article-link" href={url}>{item.text}</a>;

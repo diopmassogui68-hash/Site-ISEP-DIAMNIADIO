@@ -14,7 +14,7 @@ export default function CampusFigures(){
             <div className="col-1 content-stretch flex flex-col items-center justify-self-stretch relative row-1 self-start shrink-0" data-node-id="495:6647" data-name="Container">
               <div className="content-stretch flex flex-col items-start pb-[8px] relative shrink-0" data-node-id="495:6648" data-name="Margin">
                 <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="495:6649" data-name="Container">
-                  <div className="[word-break:break-word] flex flex-col font-['Times_New_Roman'] justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6650">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-extrabold justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6650">
                     <p className="leading-[48px]">
                       {"2"}
                     </p>
@@ -30,7 +30,7 @@ export default function CampusFigures(){
             <div className="col-3 content-stretch flex flex-col items-center justify-self-stretch relative row-1 self-start shrink-0" data-node-id="495:6652" data-name="Container">
               <div className="content-stretch flex flex-col items-start pb-[8px] relative shrink-0" data-node-id="495:6653" data-name="Margin">
                 <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="495:6654" data-name="Container">
-                  <div className="[word-break:break-word] flex flex-col font-['Times_New_Roman'] justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6655">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-extrabold justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6655">
                     <p className="leading-[48px]">
                       {"1509"}
                     </p>
@@ -46,7 +46,7 @@ export default function CampusFigures(){
             <div className="col-4 content-stretch flex flex-col items-center justify-self-stretch relative row-1 self-start shrink-0" data-node-id="495:6657" data-name="Container">
               <div className="content-stretch flex flex-col items-start pb-[8px] relative shrink-0" data-node-id="495:6658" data-name="Margin">
                 <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="495:6659" data-name="Container">
-                  <div className="[word-break:break-word] flex flex-col font-['Times_New_Roman'] justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6660">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-extrabold justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6660">
                     <p className="leading-[48px]">
                       {"7"}
                     </p>
@@ -62,7 +62,7 @@ export default function CampusFigures(){
             <div className="col-5 content-stretch flex flex-col items-center justify-center justify-self-stretch relative row-1 self-start shrink-0" data-node-id="495:6662" data-name="Container">
               <div className="content-stretch flex flex-col items-start pb-[8px] relative shrink-0" data-node-id="495:6663" data-name="Margin">
                 <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="495:6664" data-name="Container">
-                  <div className="[word-break:break-word] flex flex-col font-['Times_New_Roman'] justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6665">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-extrabold justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6665">
                     <p className="leading-[48px]">
                       {"+10"}
                     </p>
@@ -78,7 +78,7 @@ export default function CampusFigures(){
             <div className="col-2 content-stretch flex flex-col items-center justify-self-stretch relative row-1 self-start shrink-0" data-node-id="495:6667" data-name="Container">
               <div className="content-stretch flex flex-col items-start pb-[8px] relative shrink-0" data-node-id="495:6668" data-name="Margin">
                 <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="495:6669" data-name="Container">
-                  <div className="[word-break:break-word] flex flex-col font-['Times_New_Roman'] justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6670">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans'] font-extrabold justify-center leading-[0] not-italic relative shrink-0 text-[#c89a6b] text-[64px] text-center whitespace-nowrap" data-node-id="495:6670">
                     <p className="leading-[48px]">
                       {"10"}
                     </p>

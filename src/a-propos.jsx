@@ -1,3 +1,4 @@
+import Icon from './Icon.jsx';
 import HistorySection from './HistorySection.jsx';
 import {sitePath} from './routes.js';
 const imgBackground = "./assets/4b73587c-83db-427b-a085-e494cbea4b5c.png";
@@ -884,7 +885,7 @@ export default function AProposSo() {
           <div className="gap-x-[24px] gap-y-[24px] grid grid-cols-[repeat(3,minmax(0,1fr))] grid-rows-[_265.98px] relative shrink-0 w-full" data-node-id="512:11771" data-name="Container">
             <div className="bg-[#f9f9f9] border border-[rgba(124,87,46,0.1)] border-solid col-1 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch p-[33px] relative rounded-[8px] row-1 self-start shrink-0" data-node-id="512:11772" data-name="Background+Border">
               <div className="[word-break:break-word] flex flex-col font-['Material_Symbols_Outlined'] justify-center leading-[0] not-italic relative shrink-0 text-[#7c572e] text-[64px] tracking-[-1.28px] whitespace-nowrap" data-node-id="512:11773">
-                <p className="leading-[70.4px]">school</p>
+                <Icon name="school"/>
               </div>
               <div className="relative shrink-0 w-full" data-node-id="512:11774" data-name="Heading 3">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[7.89px] relative size-full">
@@ -905,7 +906,7 @@ export default function AProposSo() {
             </div>
             <div className="bg-[#f9f9f9] border border-[rgba(124,87,46,0.1)] border-solid col-2 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch p-[33px] relative rounded-[8px] row-1 self-start shrink-0" data-node-id="512:11778" data-name="Background+Border">
               <div className="[word-break:break-word] flex flex-col font-['Material_Symbols_Outlined'] justify-center leading-[0] not-italic relative shrink-0 text-[#7c572e] text-[64px] tracking-[-1.28px] whitespace-nowrap" data-node-id="512:11779">
-                <p className="leading-[70.4px]">settings_accessibility</p>
+                <Icon name="settings_accessibility"/>
               </div>
               <div className="relative shrink-0 w-full" data-node-id="512:11780" data-name="Heading 3">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[7.89px] relative size-full">
@@ -926,7 +927,7 @@ export default function AProposSo() {
             </div>
             <div className="bg-[#f9f9f9] border border-[rgba(124,87,46,0.1)] border-solid col-3 content-stretch flex flex-col gap-[8px] items-start justify-self-stretch p-[33px] relative rounded-[8px] row-1 self-start shrink-0" data-node-id="512:11784" data-name="Background+Border">
               <div className="[word-break:break-word] flex flex-col font-['Material_Symbols_Outlined'] justify-center leading-[0] not-italic relative shrink-0 text-[#7c572e] text-[64px] tracking-[-1.28px] whitespace-nowrap" data-node-id="512:11785">
-                <p className="leading-[70.4px]">emoji_events</p>
+                <Icon name="emoji_events"/>
               </div>
               <div className="relative shrink-0 w-full" data-node-id="512:11786" data-name="Heading 3">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[7.89px] relative size-full">

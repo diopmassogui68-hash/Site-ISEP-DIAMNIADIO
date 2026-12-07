@@ -6,36 +6,76 @@ const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
 const poleSelector='[data-node-id="495:6559"],[data-technological-poles]';
 const chrome='[data-composed-section],[data-name="Main Footer Body"],[data-name="TopNavBar"]';
 
+// « Notre histoire »: the timeline draws itself, each milestone lights up when
+// the line reaches it, then its photograph unfolds from the line.
 function observeHistory(main){
   const section=main.querySelector('#notre-histoire');
   if(!section)return ()=>{};
-  const desktop=!!section.dataset.nodeId;
-  const images=desktop?['495:7343','495:7347','495:7344','495:7342'].map(id=>section.querySelector('[data-node-id="'+id+'"] img')):[...section.querySelectorAll('figure img')];
-  const pending=images.filter(Boolean);
-  let disposed=false;
   const animations=new Set();
-  pending.forEach(img=>{img.style.opacity='0'});
-  async function reveal(group){
-    await Promise.allSettled(group.map(img=>img.decode()));
-    if(disposed)return;
-    group.forEach((img,i)=>{
-      img.style.removeProperty('opacity');
-      const a=img.animate([{opacity:0,scale:1.06},{opacity:1,scale:1}],{duration:1300,delay:i*220,easing:soft,fill:'backwards'});
-      animations.add(a);a.onfinish=()=>animations.delete(a);
-    });
+  let disposed=false;
+  const play=(node,frames,options)=>{if(!node)return;const a=node.animate(frames,{fill:'backwards',easing:expo,...options});animations.add(a);a.onfinish=()=>animations.delete(a)};
+  const desktop=!!section.dataset.nodeId;
+  const hidden=[];
+  const hide=nodes=>nodes.forEach(n=>{if(n){n.style.opacity='0';hidden.push(n)}});
+  let run;
+  if(desktop){
+    const line=section.querySelector('[data-node-id="495:7329"]');
+    const box=section.querySelector('[data-node-id="495:7328"]');
+    const photos=['495:7343','495:7347','495:7344','495:7342'].map(id=>section.querySelector('[data-node-id="'+id+'"]')).filter(Boolean);
+    const intro=[...section.querySelectorAll('[data-node-id="523:11901"],[data-node-id="495:7327"]')];
+    const marks=box?[...box.querySelectorAll('img')].filter(img=>!photos.some(p=>p.contains(img))):[];
+    const labels=box?[...box.querySelectorAll('p')]:[];
+    hide([...intro,...marks,...labels,...photos]);
+    run=()=>{
+      const L=line?.getBoundingClientRect();
+      const draw=1700,start=420;
+      const at=el=>{if(!L)return start;const r=el.getBoundingClientRect();return start+clamp((r.left+r.width/2-L.left)/L.width,0,1)*draw};
+      intro.forEach((n,i)=>play(n,[{opacity:0,translate:'0 30px'},{opacity:1,translate:'0 0'}],{duration:1100,delay:i*120}));
+      if(line){line.style.transformOrigin='left center';play(line,[{scale:'0 1'},{scale:'1 1'}],{duration:draw,delay:start,easing:'cubic-bezier(.65,0,.35,1)'})}
+      marks.forEach(m=>play(m,[{opacity:0,scale:.3},{opacity:1,scale:1}],{duration:650,delay:at(m),easing:'cubic-bezier(.34,1.56,.64,1)'}));
+      labels.forEach(p=>play(p,[{opacity:0,translate:'0 14px'},{opacity:1,translate:'0 0'}],{duration:900,delay:at(p)+120}));
+      photos.forEach(ph=>{
+        const above=L?ph.getBoundingClientRect().top<L.top:true;
+        play(ph,[{opacity:0,clipPath:above?'inset(100% 0 0 0 round 14px)':'inset(0 0 100% 0 round 14px)',translate:above?'0 18px':'0 -18px'},
+          {opacity:1,clipPath:'inset(0 0 0 0 round 14px)',translate:'0 0'}],{duration:1200,delay:at(ph)+160});
+        play(ph.querySelector('img'),[{scale:1.25},{scale:1}],{duration:1600,delay:at(ph)+160,easing:soft});
+      });
+      hidden.forEach(n=>n.style.removeProperty('opacity'));
+    };
+  }else{
+    const figures=[...section.querySelectorAll('figure')];
+    hide(figures);
+    run=()=>{figures.forEach((f,i)=>play(f,[{opacity:0,clipPath:'inset(0 0 100% 0 round 16px)'},{opacity:1,clipPath:'inset(0 0 0 0 round 16px)'}],{duration:1200,delay:i*180}));hidden.forEach(n=>n.style.removeProperty('opacity'))};
   }
   const observer=new IntersectionObserver(entries=>{
-    const visible=entries.filter(e=>e.isIntersecting);
-    if(!visible.length)return;
-    if(desktop){observer.disconnect();reveal(pending)}
-    else{visible.forEach(e=>observer.unobserve(e.target));reveal(visible.map(e=>e.target))}
-  },{threshold:.2});
-  function start(){
-    if(document.documentElement.dataset.entrance)return;
-    if(desktop)observer.observe(pending[0]);else pending.forEach(img=>observer.observe(img));
-  }
+    if(!entries.some(e=>e.isIntersecting)||disposed)return;
+    observer.disconnect();run();
+  },{rootMargin:'0px 0px -18% 0px'});
+  function start(){if(!document.documentElement.dataset.entrance)observer.observe(section)}
   start();window.addEventListener('isep:hero',start);
-  return ()=>{disposed=true;observer.disconnect();window.removeEventListener('isep:hero',start);animations.forEach(a=>a.cancel());pending.forEach(img=>img.style.removeProperty('opacity'))};
+  return ()=>{disposed=true;observer.disconnect();window.removeEventListener('isep:hero',start);animations.forEach(a=>a.cancel());hidden.forEach(n=>n.style.removeProperty('opacity'))};
+}
+
+// Key figures count up the first time they are seen.
+function countFigures(main){
+  const numbers=[...main.querySelectorAll('#campus-figures-title p,[data-node-id="495:7377"] p,.campus-figures p')].filter(p=>/^\+?\d[\d\s]*$/.test(p.textContent.trim()));
+  const original=new Map(numbers.map(p=>[p,p.textContent]));
+  const frames=new Set();
+  const observer=new IntersectionObserver(entries=>{
+    entries.filter(e=>e.isIntersecting).forEach(({target},i)=>{
+      observer.unobserve(target);
+      const text=original.get(target),value=parseInt(text.replace(/\D/g,''),10),prefix=text.trim().startsWith('+')?'+':'';
+      const begin=performance.now()+i*90,length=1900;
+      const step=now=>{
+        const t=clamp((now-begin)/length,0,1),eased=1-Math.pow(2,-10*t);
+        target.textContent=prefix+Math.round(value*(t===1?1:eased));
+        if(t<1){const id=requestAnimationFrame(step);frames.add(id)}
+      };
+      target.textContent=prefix+'0';frames.add(requestAnimationFrame(step));
+    });
+  },{rootMargin:'0px 0px -12% 0px'});
+  numbers.forEach(p=>{if(p.getBoundingClientRect().top>innerHeight*.9)observer.observe(p)});
+  return ()=>{observer.disconnect();frames.forEach(cancelAnimationFrame);original.forEach((t,p)=>{p.textContent=t})};
 }
 
 // What kind of entrance an element gets.
@@ -47,6 +87,9 @@ function choreography(kind,side){
     case 'title':return {frames:[
       {opacity:0,translate:'0 55%',clipPath:'inset(0 0 100% 0)'},
       {opacity:1,translate:'0 0',clipPath:'inset(-25% -6% -30% -6%)'}],duration:1150,easing:expo,step:85};
+    case 'pole':return {frames:[
+      {clipPath:'inset(18% 0% 0% 0% round 26px)',translate:'0 70px',opacity:0},
+      {clipPath:'inset(0% 0% 0% 0% round 16px)',translate:'0 0',opacity:1}],duration:1500,easing:expo,cascade:true};
     case 'card':return {frames:[
       {opacity:0,translate:`${side*14}px 56px`,scale:.97},
       {opacity:1,translate:'0 0',scale:1}],duration:1250,easing:expo};
@@ -65,7 +108,7 @@ export function observeReveals(main,cover){
   function setup(){
     cleanup();
     if(preference.matches)return;
-    const stopHistory=observeHistory(main);
+    const stopHistory=observeHistory(main),stopCount=countFigures(main);
     const animations=new Set(),photos=new Map(),visible=new Set();
     let frameId=0;
     function play(node,frames,options){
@@ -89,10 +132,10 @@ export function observeReveals(main,cover){
         {opacity:0,translate:'0 48px',clipPath:'inset(0 0 100% 0)'},
         {opacity:1,translate:'0 0',clipPath:'inset(-10% -4% -14% -4%)'}
       ],{delay:base+Math.min(i,9)*85,duration:1250}));
-      if(heroPhoto)play(heroPhoto,[{scale:1.22,filter:'brightness(.82)'},{scale:1.1,filter:'brightness(1)'}],{duration:2200,easing:soft});
+      // The cover eases into the exact scale the parallax keeps it at, so nothing snaps when it ends.
+      if(heroPhoto){update();const rest=parseFloat(getComputedStyle(heroPhoto).scale)||1;
+        play(heroPhoto,[{scale:rest*1.06,filter:'brightness(.88)'},{scale:rest,filter:'brightness(1)'}],{duration:document.documentElement.dataset.navigated?1600:2400,easing:soft})}
     }
-    if(document.documentElement.dataset.entrance==='first')window.addEventListener('isep:hero',enter,{once:true});
-    else enter();
 
     // Large photographs travel slightly slower than the page.
     for(const img of main.querySelectorAll('img')){
@@ -124,6 +167,8 @@ export function observeReveals(main,cover){
     const camera=new IntersectionObserver(entries=>{
       for(const e of entries){if(e.isIntersecting)visible.add(e.target);else visible.delete(e.target)}
       schedule();
+    if(document.documentElement.dataset.entrance==='first')window.addEventListener('isep:hero',enter,{once:true});
+    else enter();
     },{rootMargin:'120px'});
     photos.forEach((img,frame)=>camera.observe(frame));
     window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);
@@ -132,6 +177,8 @@ export function observeReveals(main,cover){
     // Scroll reveals.
     const kinds=new Map();
     const add=(node,kind)=>{if(node&&!kinds.has(node))kinds.set(node,kind)};
+    main.querySelectorAll('[data-reveal]').forEach(n=>{if(!n.closest('.site-footer'))add(n,n.dataset.reveal||'rise')});
+    main.querySelectorAll('[data-node-id="495:6560"],[data-node-id="495:6593"]').forEach(n=>add(n,'pole'));
     const cards=main.querySelectorAll('.catalog-list>a,.news-grid article,[data-name="Article"],[data-name="Background+Border+Shadow"],[data-name^="Side Article"],[data-name^="Featured Article"],[data-name^="Row "],[data-name^="News "],[data-name="Gallery"]');
     cards.forEach(n=>add(n,'card'));
     photos.forEach((img,frame)=>add(frame,'photo'));
@@ -159,6 +206,12 @@ export function observeReveals(main,cover){
         const side=r.left+r.width/2>innerWidth*.55?1:-1;
         const c=choreography(kinds.get(target),side);
         const delay=Math.min(i,6)*95;
+        if(c.cascade){
+          play(target,c.frames,{duration:c.duration,easing:c.easing,delay});
+          const chips=[...new Set([...target.querySelectorAll('p')].map(p=>p.parentElement))];
+          chips.forEach((chip,j)=>play(chip,[{opacity:0,translate:'0 18px'},{opacity:1,translate:'0 0'}],{duration:900,easing:soft,delay:delay+380+j*55}));
+          return;
+        }
         const lines=c.step&&target.children.length>1&&[...target.children].every(n=>n.tagName==='P')?[...target.children]:null;
         if(lines)lines.forEach((line,j)=>play(line,c.frames,{duration:c.duration,easing:c.easing,delay:delay+j*c.step}));
         else play(target,c.frames,{duration:c.duration,easing:c.easing,delay});
@@ -167,8 +220,8 @@ export function observeReveals(main,cover){
     for(const [target] of kinds){
       const r=target.getBoundingClientRect();
       if(!r.width||r.top<innerHeight*.92)continue;
-      if(target.closest(poleSelector)||(target.closest(chrome)&&!target.closest('.site-footer')))continue;
-      if(CSS.supports('animation-timeline:view()')&&target.closest('.motion-photo,[data-node-id="495:6560"],[data-node-id="495:6593"],[data-node-id="495:6805"],[data-node-id="495:6808"]'))continue;
+      if((target.closest(poleSelector)&&kinds.get(target)!=='pole')||(target.closest(chrome)&&!target.closest('.site-footer')))continue;
+      if(CSS.supports('animation-timeline:view()')&&target.closest('.motion-photo,[data-node-id="495:6805"],[data-node-id="495:6808"]'))continue;
       let parent=target.parentElement,nested=false;
       while(parent&&parent!==main){if(kinds.has(parent)&&tracked.has(parent)){nested=true;break}parent=parent.parentElement}
       if(nested)continue;
@@ -176,7 +229,7 @@ export function observeReveals(main,cover){
     }
 
     cleanup=()=>{
-      stopHistory();
+      stopHistory();stopCount();
       animations.forEach(a=>a.cancel());camera.disconnect();observer.disconnect();cancelAnimationFrame(frameId);
       window.removeEventListener('isep:hero',enter);window.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule);
       tracked.forEach(n=>n.classList.remove('motion-waiting'));

@@ -6,7 +6,7 @@ let lenis=null;
 
 export function startSmoothScroll(){
   if(lenis||matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(hover: none)').matches)return lenis;
-  lenis=new Lenis({lerp:.085,wheelMultiplier:.95,smoothWheel:true});
+  lenis=new Lenis({lerp:.075,wheelMultiplier:1.05,smoothWheel:true});
   const tick=time=>{lenis.raf(time);requestAnimationFrame(tick)};
   requestAnimationFrame(tick);
   watchHeader();

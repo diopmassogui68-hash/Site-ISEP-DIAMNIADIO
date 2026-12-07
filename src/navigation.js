@@ -43,6 +43,7 @@ export function installNavigation(load, render) {
       document.title=route.label+' · ISEP Amadou Trawaré de Diamniadio';
       document.documentElement.dataset.page=route.key;
       delete document.documentElement.dataset.entrance;
+      document.documentElement.dataset.navigated='1';
       scrollToY(y??0);
       render(route,data);
       const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));
