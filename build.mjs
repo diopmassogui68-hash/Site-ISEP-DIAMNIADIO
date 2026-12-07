@@ -1,13 +1,30 @@
 import {build} from 'esbuild';
 import fs from 'node:fs';
 import path from 'node:path';
+import sharp from 'sharp';
 import {pages} from './src/routes.js';
 
 const routes=[...pages,{key:'informations',label:'Informations',path:'informations'}];
 const template=fs.readFileSync('index.html','utf8').replace('{{signature}}',
   [...'ISEP-AT DIAMNIADIO'].map((letter,i)=>'<i style="--letter:'+i+'">'+(letter===' '?'&nbsp;':letter)+'</i>').join(''));
 fs.mkdirSync('dist',{recursive:true});
-fs.cpSync('public/assets','dist/assets',{recursive:true});
+// Heavy photographs are served as WebP, at most 1920 px wide. Results are cached
+// so only new or changed pictures are converted again.
+const converted=new Map();
+const cacheDir='node_modules/.cache/isep-images';
+fs.mkdirSync(cacheDir,{recursive:true});
+fs.rmSync('dist/assets',{recursive:true,force:true});
+fs.mkdirSync('dist/assets',{recursive:true});
+await Promise.all(fs.readdirSync('public/assets').map(async name=>{
+ const source=path.join('public/assets',name),stat=fs.statSync(source);
+ if(!/\.(png|jpe?g)$/i.test(name)||stat.size<120*1024){fs.copyFileSync(source,path.join('dist/assets',name));return}
+ const webp=name.replace(/\.(png|jpe?g)$/i,'.webp');
+ const cached=path.join(cacheDir,stat.size+'-'+Math.round(stat.mtimeMs)+'-'+webp);
+ if(!fs.existsSync(cached))await sharp(source).rotate().resize({width:1920,withoutEnlargement:true}).webp({quality:80,effort:4}).toFile(cached);
+ fs.copyFileSync(cached,path.join('dist/assets',webp));
+ converted.set(name,webp);
+}));
+const useWebp=text=>text.replace(/assets\/([\w-]+\.(?:png|jpe?g))/gi,(m,name)=>converted.has(name)?'assets/'+converted.get(name):m);
 fs.copyFileSync('src/desktop.css','dist/desktop.css');
 fs.copyFileSync('src/site.css','dist/site.css');
 
@@ -42,6 +59,16 @@ for(const page of routes){
  const base=page.path?'../'.repeat(page.path.split('/').length):'./';
  fs.mkdirSync(folder,{recursive:true});
  const cover=page.key==='informations'?'':JSON.parse(fs.readFileSync('src/content/'+page.key+'.json','utf8')).cover;
- fs.writeFileSync(path.join(folder,'index.html'),template.replace('{{base}}',base).replaceAll('{{page}}',page.key).replace('{{title}}',page.label).replace('{{preload}}',cover?'<link rel="preload" as="image" href="'+cover+'">':''));
+ fs.writeFileSync(path.join(folder,'index.html'),useWebp(template.replace('{{base}}',base).replaceAll('{{page}}',page.key).replace('{{title}}',page.label).replace('{{preload}}',cover?'<link rel="preload" as="image" href="'+cover+'">':'')));
 }
 
+
+for(const dir of ['dist/app','dist/pages']){
+ for(const file of fs.readdirSync(dir,{recursive:true})){
+  const full=path.join(dir,String(file));
+  if(!/\.js$/.test(full))continue;
+  const text=fs.readFileSync(full,'utf8'),next=useWebp(text);
+  if(next!==text)fs.writeFileSync(full,next);
+ }
+}
+console.log('Images converties en WebP :',converted.size);

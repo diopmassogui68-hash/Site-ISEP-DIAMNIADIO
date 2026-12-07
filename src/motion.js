@@ -82,14 +82,14 @@ function countFigures(main){
 function choreography(kind,side){
   switch(kind){
     case 'photo':return {frames:[
-      {clipPath:'inset(12% 9% 12% 9% round 22px)',opacity:0},
-      {clipPath:'inset(0% 0% 0% 0% round 0px)',opacity:1}],duration:1500,easing:expo};
+      {opacity:0,translate:'0 64px',scale:.94},
+      {opacity:1,translate:'0 0',scale:1}],duration:1500,easing:expo};
     case 'title':return {frames:[
       {opacity:0,translate:'0 55%',clipPath:'inset(0 0 100% 0)'},
       {opacity:1,translate:'0 0',clipPath:'inset(-25% -6% -30% -6%)'}],duration:1150,easing:expo,step:85};
     case 'pole':return {frames:[
-      {clipPath:'inset(18% 0% 0% 0% round 26px)',translate:'0 70px',opacity:0},
-      {clipPath:'inset(0% 0% 0% 0% round 16px)',translate:'0 0',opacity:1}],duration:1500,easing:expo,cascade:true};
+      {opacity:0,translate:'0 80px',scale:.95},
+      {opacity:1,translate:'0 0',scale:1}],duration:1500,easing:expo,cascade:true};
     case 'card':return {frames:[
       {opacity:0,translate:`${side*14}px 56px`,scale:.97},
       {opacity:1,translate:'0 0',scale:1}],duration:1250,easing:expo};
@@ -134,7 +134,7 @@ export function observeReveals(main,cover){
       ],{delay:base+Math.min(i,9)*85,duration:1250}));
       // The cover eases into the exact scale the parallax keeps it at, so nothing snaps when it ends.
       if(heroPhoto){update();const rest=parseFloat(getComputedStyle(heroPhoto).scale)||1;
-        play(heroPhoto,[{scale:rest*1.06,filter:'brightness(.88)'},{scale:rest,filter:'brightness(1)'}],{duration:document.documentElement.dataset.navigated?1600:2400,easing:soft})}
+        play(heroPhoto,[{scale:rest*1.06},{scale:rest}],{duration:document.documentElement.dataset.navigated?1600:2400,easing:soft})}
     }
 
     // Large photographs travel slightly slower than the page.
@@ -149,18 +149,22 @@ export function observeReveals(main,cover){
     }
     function update(){
       frameId=0;
+      // Read every position first, then write, so the browser lays out once per frame.
+      const H=innerHeight,writes=[];
       for(const frame of visible){
         const r=frame.getBoundingClientRect();
-        const progress=clamp((innerHeight-r.top)/(innerHeight+r.height),0,1);
-        const img=photos.get(frame);
-        img.style.setProperty('--photo-shift',((progress-.5)*Math.min(r.height*.16,120)).toFixed(2)+'px');
-        img.style.setProperty('--photo-scale',(1.2-.06*progress).toFixed(4));
+        const progress=clamp((H-r.top)/(H+r.height),0,1);
+        writes.push([photos.get(frame),((progress-.5)*Math.min(r.height*.16,120)).toFixed(1)+'px',(1.2-.06*progress).toFixed(3)]);
       }
-      if(hero&&heroCopy){
-        const r=hero.getBoundingClientRect();
-        const travel=clamp(64-r.top,0,r.height);
-        heroCopy.style.translate='0 '+(travel*.28).toFixed(2)+'px';
-        heroCopy.style.opacity=String(clamp(1-travel/Math.max(460,innerHeight*.8),.08,1));
+      const heroBox=hero&&heroCopy?hero.getBoundingClientRect():null;
+      for(const [img,shift,scale] of writes){
+        if(img.dataset.shift!==shift){img.dataset.shift=shift;img.style.setProperty('--photo-shift',shift)}
+        if(img.dataset.scale!==scale){img.dataset.scale=scale;img.style.setProperty('--photo-scale',scale)}
+      }
+      if(heroBox){
+        const travel=clamp(64-heroBox.top,0,heroBox.height);
+        heroCopy.style.translate='0 '+(travel*.28).toFixed(1)+'px';
+        heroCopy.style.opacity=String(clamp(1-travel/Math.max(460,H*.8),.08,1).toFixed(3));
       }
     }
     function schedule(){if(!frameId)frameId=requestAnimationFrame(update)}
@@ -219,7 +223,7 @@ export function observeReveals(main,cover){
     },{rootMargin:'0px 0px -11% 0px'});
     for(const [target] of kinds){
       const r=target.getBoundingClientRect();
-      if(!r.width||r.top<innerHeight*.92)continue;
+      if(r.width<8||r.height<8||r.top<innerHeight*.92||r.top+scrollY>document.documentElement.scrollHeight-24)continue;
       if((target.closest(poleSelector)&&kinds.get(target)!=='pole')||(target.closest(chrome)&&!target.closest('.site-footer')))continue;
       if(CSS.supports('animation-timeline:view()')&&target.closest('.motion-photo,[data-node-id="495:6805"],[data-node-id="495:6808"]'))continue;
       let parent=target.parentElement,nested=false;

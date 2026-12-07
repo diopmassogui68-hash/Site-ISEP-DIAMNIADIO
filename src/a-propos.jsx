@@ -492,7 +492,6 @@ export default function AProposSo() {
             <div className="col-2 drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25),0px_4px_2px_rgba(0,0,0,0.25)] h-[500px] justify-self-start relative row-1 self-center shrink-0 w-[584px]" data-node-id="495:7351" data-name="Container">
               <div className="absolute h-[500px] left-0 overflow-clip rounded-[12px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)] top-0 w-[584px]" data-node-id="495:7352" data-name="Directeur ISEP">
                 <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[12px]">
-                  <img alt="" className="absolute h-[116.8%] left-0 max-w-none top-[-8.4%] w-full" src={imgDirecteurIsep} />
                 </div>
                 <div className="absolute h-[719px] left-[-180px] top-[-94px] w-[976px]" data-node-id="495:7353" data-name="image 24">
                   <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage24} />

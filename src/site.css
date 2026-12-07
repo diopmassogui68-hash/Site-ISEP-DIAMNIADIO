@@ -236,8 +236,6 @@ html[data-scrolled="yes"] .site-header{box-shadow:0 8px 30px #3216071a}
   :is(.action,.article-link,.catalog-list a,.desktop-art a[data-name="A"],.desktop-art a[data-name="Button"],.desktop-art .live-control,.hero-pill):hover{translate:0 -3px;box-shadow:0 12px 28px #32160726}
   .desktop-art :is([data-name="Article"],[data-name^="Side Article"],[data-name^="News "]),.news-grid article{transition:translate .7s cubic-bezier(.16,1,.3,1),box-shadow .7s cubic-bezier(.16,1,.3,1)}
   .desktop-art :is([data-name="Article"],[data-name^="Side Article"],[data-name^="News "]):hover,.news-grid article:hover{translate:0 -6px;box-shadow:0 22px 48px #3216071f}
-  .travelling-photo{transition:filter .8s ease}
-  .photo-viewport:hover .travelling-photo{filter:saturate(1.08) brightness(1.03)}
 }
 @media(prefers-reduced-motion:no-preference){
   ::view-transition-group(root){animation:none}
@@ -293,3 +291,4 @@ html[data-scrolled="yes"] .site-header{box-shadow:0 8px 30px #3216071a}
 
 .material-icon{display:block}
 .compact-icon{display:block;color:#7c572e;margin-top:22px}
+.travelling-photo{will-change:translate,scale}

@@ -1270,7 +1270,6 @@ export default function Acceuil() {
           <div className="col-2 content-stretch drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25),0px_4px_2px_rgba(0,0,0,0.25)] flex flex-col items-start justify-self-start relative row-1 self-center shrink-0" data-node-id="495:6805" data-name="Container">
             <div className="h-[500px] overflow-clip relative rounded-[12px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)] shrink-0 w-[584px]" data-node-id="495:6806" data-name="Directeur ISEP">
               <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[12px]">
-                <img alt="" className="absolute h-[116.8%] left-0 max-w-none top-[-8.4%] w-full" src={imgDirecteurIsep} />
               </div>
               <div className="absolute h-[719px] left-[-180px] top-[-94px] w-[976px]" data-node-id="495:6807" data-name="image 24">
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage24} />

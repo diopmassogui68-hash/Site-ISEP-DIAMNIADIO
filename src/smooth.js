@@ -33,9 +33,11 @@ function watchHeader(){
     const y=scrollY,delta=y-last;
     if(Math.abs(delta)<4)return;
     const menuOpen=document.querySelector('.navigation.expanded,.search-results');
-    html.dataset.scrolled=y>24?'yes':'no';
-    if(y>320&&delta>0&&!menuOpen)html.dataset.header='away';
-    else delete html.dataset.header;
+    // Only touch <html> when the state really changes: every write restyles the page.
+    const scrolled=y>24?'yes':'no',away=y>320&&delta>0&&!menuOpen;
+    if(html.dataset.scrolled!==scrolled)html.dataset.scrolled=scrolled;
+    if(away&&html.dataset.header!=='away')html.dataset.header='away';
+    else if(!away&&html.dataset.header)delete html.dataset.header;
     last=y;
   });
 }
