@@ -1,4 +1,5 @@
 import {pages} from './routes.js';
+import {scrollToY,scrollToElement} from './smooth.js';
 
 const routes=[...pages,{key:'informations',path:'informations',label:'Informations'}];
 
@@ -42,11 +43,11 @@ export function installNavigation(load, render) {
       document.title=route.label+' · ISEP Amadou Trawaré de Diamniadio';
       document.documentElement.dataset.page=route.key;
       delete document.documentElement.dataset.entrance;
-      window.scrollTo({top:y??0,behavior:'instant'});
+      scrollToY(y??0);
       render(route,data);
       const target=document.getElementById(decodeURIComponent(url.hash.slice(1)));
-      if(y==null && target)target.scrollIntoView({behavior:'instant'});
-      else window.scrollTo({top:y??0,behavior:'instant'});
+      if(y==null && target)scrollToElement(target,{instant:true});
+      else scrollToY(y??0);
       const main=document.querySelector('main');
       if(main){main.tabIndex=-1;main.focus({preventScroll:true})}
     }
@@ -61,6 +62,8 @@ export function installNavigation(load, render) {
     const url=new URL(link.href);
     if(!resolve(url))return;
     event.preventDefault();
+    const anchor=url.hash&&url.pathname===location.pathname&&document.getElementById(decodeURIComponent(url.hash.slice(1)));
+    if(anchor){history.replaceState(history.state,'',url);scrollToElement(anchor);return}
     navigate(url);
   });
   window.addEventListener('popstate',()=>navigate(new URL(location.href),true));

@@ -1,0 +1,41 @@
+import Lenis from 'lenis';
+
+// One smooth-scroll engine for the whole site. Native scrolling stays in charge
+// on touch screens and when the visitor asks for reduced motion.
+let lenis=null;
+
+export function startSmoothScroll(){
+  if(lenis||matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(hover: none)').matches)return lenis;
+  lenis=new Lenis({lerp:.085,wheelMultiplier:.95,smoothWheel:true});
+  const tick=time=>{lenis.raf(time);requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+  watchHeader();
+  return lenis;
+}
+
+export function scrollToY(y,{instant=true}={}){
+  if(lenis)lenis.scrollTo(y,{immediate:instant,force:true,duration:1.35,easing:t=>1-Math.pow(1-t,4)});
+  else window.scrollTo({top:y,behavior:instant?'instant':'smooth'});
+}
+
+export function scrollToElement(el,{instant=false}={}){
+  if(!el)return;
+  const y=el.getBoundingClientRect().top+scrollY-96;
+  scrollToY(Math.max(0,y),{instant});
+}
+
+// The header steps aside while reading downwards and returns as soon as the
+// visitor scrolls back up.
+function watchHeader(){
+  const html=document.documentElement;
+  let last=scrollY;
+  lenis.on('scroll',()=>{
+    const y=scrollY,delta=y-last;
+    if(Math.abs(delta)<4)return;
+    const menuOpen=document.querySelector('.navigation.expanded,.search-results');
+    html.dataset.scrolled=y>24?'yes':'no';
+    if(y>320&&delta>0&&!menuOpen)html.dataset.header='away';
+    else delete html.dataset.header;
+    last=y;
+  });
+}

@@ -7,6 +7,8 @@ import CompactPage,{linkFor} from './CompactPage.jsx';
 import Information from './Information.jsx';
 import {pages,pageLink} from './routes.js';
 import {observeReveals} from './motion.js';
+import {enhanceDesktop} from './enhance.js';
+import {startSmoothScroll,scrollToElement} from './smooth.js';
 
 function getViewport(){return document.documentElement.clientWidth}
 function App({Page,current,content}){
@@ -34,8 +36,9 @@ function App({Page,current,content}){
  if(!href && /^découvrir le programme$/i.test(text)&&main.querySelector('#programme'))href=pageLink(current)+'#programme';
  if(href){if(control.tagName==='A')control.setAttribute('href',href);else control.onclick=()=>followLink(href)}
  }
+ enhanceDesktop(main);
  }
- const fragment=location.hash.slice(1);if(fragment)document.getElementById(fragment)?.scrollIntoView();
+ const fragment=location.hash.slice(1);if(fragment)scrollToElement(document.getElementById(decodeURIComponent(fragment)),{instant:true});
  const stopMotion=observeReveals(main,content?.cover);
  window.dispatchEvent(new CustomEvent('isep:ready',{detail:content?.cover}));
  return stopMotion;
@@ -60,10 +63,12 @@ function initialRoute(key){
 }
 export function mount(key,Page,content){
  const current=initialRoute(key);if(!current)return;
+ startSmoothScroll();
  createRoot(document.getElementById('root')).render(<App current={current} Page={Page} content={content}/>);
 }
 export async function startSite(loaders){
  const current=initialRoute(document.documentElement.dataset.page);if(!current)return;
+ startSmoothScroll();
  const cache=new Map();
  function load(key){
    if(!cache.has(key))cache.set(key,loaders[key]().catch(error=>{cache.delete(key);throw error}));
