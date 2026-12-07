@@ -1,0 +1,7 @@
+// Déploiement Cloudflare : le site compilé (dist/) servi en fichiers statiques.
+// Publier : npm run deploy
+{
+  "name": "isep-diamniadio",
+  "compatibility_date": "2026-12-03",
+  "assets": { "directory": "./dist" }
+}

@@ -58,7 +58,7 @@ function observeHistory(main){
 
 // Key figures count up the first time they are seen.
 function countFigures(main){
-  const numbers=[...main.querySelectorAll('#campus-figures-title p,[data-node-id="495:7377"] p,.campus-figures p')].filter(p=>/^\+?\d[\d\s]*$/.test(p.textContent.trim()));
+  const numbers=[...main.querySelectorAll('#campus-figures-title p,[data-node-id="495:7377"] p,.campus-figures p,.m-stats dd')].filter(p=>/^\+?\d[\d\s]*$/.test(p.textContent.trim()));
   const original=new Map(numbers.map(p=>[p,p.textContent]));
   const frames=new Set();
   const observer=new IntersectionObserver(entries=>{
@@ -195,9 +195,9 @@ export function observeReveals(main,cover){
       }
       desktop.querySelectorAll('a[data-name="Button"],[data-name="Button"],.hero-pill').forEach(n=>add(n,'rise'));
     }else{
-      main.querySelectorAll('.article-section h2,.compact-news h2').forEach(n=>add(n,'title'));
-      main.querySelectorAll('.article-section h3,.article-section>div>p,.news-intro,.article-link,.message-form').forEach(n=>add(n,'rise'));
-      if(!CSS.supports('animation-timeline:view()'))main.querySelectorAll('.motion-photo').forEach(n=>add(n,'photo'));
+      main.querySelectorAll('.m-title,.m-subtitle').forEach(n=>add(n,'title'));
+      main.querySelectorAll('.m-text,.m-eyebrow,.m-buttons,.m-form,.m-chips,.m-rows,.m-courses').forEach(n=>add(n,'rise'));
+      main.querySelectorAll('.m-figure,.m-gallery figure,.graduation-panorama').forEach(n=>add(n,'photo'));
     }
     document.querySelectorAll('.site-footer [data-reveal]').forEach(n=>add(n,'rise'));
 

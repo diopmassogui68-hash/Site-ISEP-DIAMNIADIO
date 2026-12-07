@@ -8,6 +8,8 @@ const routes=[...pages,{key:'informations',label:'Informations',path:'informatio
 const template=fs.readFileSync('index.html','utf8').replace('{{signature}}',
   [...'ISEP-AT DIAMNIADIO'].map((letter,i)=>'<i style="--letter:'+i+'">'+(letter===' '?'&nbsp;':letter)+'</i>').join(''));
 fs.mkdirSync('dist',{recursive:true});
+fs.rmSync('dist/app',{recursive:true,force:true});
+fs.rmSync('dist/pages',{recursive:true,force:true});
 // Heavy photographs are served as WebP, at most 1920 px wide. Results are cached
 // so only new or changed pictures are converted again.
 const converted=new Map();

@@ -2,6 +2,14 @@ import {pages} from './routes.js';
 import {scrollToY,scrollToElement} from './smooth.js';
 
 const routes=[...pages,{key:'informations',path:'informations',label:'Informations'}];
+const warmCovers=new Set();
+
+function warmCover(src){
+  if(!src||warmCovers.has(src))return;
+  warmCovers.add(src);
+  const img=new Image();
+  img.src=src;
+}
 
 export function installNavigation(load, render) {
   const base=new URL(document.baseURI);
@@ -18,21 +26,40 @@ export function installNavigation(load, render) {
     if(url.origin!==base.origin)return;
     return routeMap.get(url.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/'));
   }
+  function prefetch(url){
+    const route=resolve(url);
+    if(!route)return;
+    load(route.key).then(data=>warmCover(data?.content?.cover)).catch(()=>{});
+  }
+  const warmMain=()=>{
+    for(const key of ['formations','actualites','a-propos','partenariat','contact']){
+      if(document.documentElement.dataset.page!==key){
+        load(key).then(data=>warmCover(data?.content?.cover)).catch(()=>{});
+      }
+    }
+  };
+  if(typeof requestIdleCallback==='function')requestIdleCallback(warmMain,{timeout:2000});
+  else setTimeout(warmMain,900);
+
   async function navigate(url,back=false) {
     const route=resolve(url);
     if(!route)return;
+    if(!back&&url.pathname===location.pathname&&!url.hash){scrollToY(0,{instant:false});return}
     save();
     const ticket=++revision;
-    transition?.skipTransition();
+    try{transition?.skipTransition?.()}catch{}
+    document.documentElement.dataset.navLoading='1';
     let data;
     try {
       data=await load(route.key);
-      if(data.content?.cover){
-        const cover=new Image();
-        cover.src=data.content.cover;
-        await Promise.race([cover.decode().catch(()=>{}),new Promise(r=>setTimeout(r,450))]);
-      }
-    }catch{if(ticket===revision)location.assign(url.href);return}
+      warmCover(data?.content?.cover);
+    }catch{
+      if(ticket===revision)delete document.documentElement.dataset.navLoading;
+      if(ticket===revision)location.assign(url.href);
+      return;
+    }finally{
+      if(ticket===revision)delete document.documentElement.dataset.navLoading;
+    }
     if(ticket!==revision)return;
     const id=back?(history.state?.isepEntry||crypto.randomUUID()):crypto.randomUUID();
     const y=back?positions.get(id):undefined;
@@ -53,10 +80,20 @@ export function installNavigation(load, render) {
       if(main){main.tabIndex=-1;main.focus({preventScroll:true})}
     }
     if(document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-      transition=document.startViewTransition(commit);
-      transition.ready.catch(()=>{});
+      try{
+        transition=document.startViewTransition(commit);
+        transition.ready.catch(()=>{});
+      }catch{commit()}
     }else commit();
   }
+  const maybePrefetch=event=>{
+    const link=event.target.closest?.('a[href]');
+    if(!link)return;
+    try{prefetch(new URL(link.href))}catch{}
+  };
+  document.addEventListener('pointerover',maybePrefetch,{passive:true});
+  document.addEventListener('touchstart',maybePrefetch,{passive:true});
+  document.addEventListener('focusin',maybePrefetch,{passive:true});
   document.addEventListener('click',event=>{
     const link=event.target.closest?.('a[href]');
     if(!link || event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.hasAttribute('download') || link.target && link.target!=='_self')return;
