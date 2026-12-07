@@ -6,6 +6,15 @@ import {pages,pageLink} from './routes.js';
 import MessageForm from './MessageForm.jsx';
 import Icon,{iconNames} from './Icon.jsx';
 
+// A long quotation (the director's letter) opens on demand.
+function Quote({block}){
+ const [open,setOpen]=useState(false);
+ const text=block.quote.replace(/^["«“]\s*|\s*["»”]$/g,''),long=text.length>420;
+ return <figure className={'m-pullquote'+(long?' m-letter':'')} data-open={open?'':undefined} data-reveal="card"><blockquote>{text}</blockquote>
+  {long&&<button type="button" className="m-letter-toggle" aria-expanded={open} onClick={()=>setOpen(o=>!o)}>{open?'Réduire':'Lire toute la lettre'}</button>}
+  {block.sign.length>0&&<figcaption>{block.sign.map((s,i)=>i?<span key={i}>{s}</span>:<strong key={i}>{s}</strong>)}</figcaption>}</figure>;
+}
+
 export function linkFor(item){
  const legacy=item.href?.match(/page=([^&]+)/)?.[1];
  const course=courses.find(p=>new RegExp('\\b'+p.label+'\\b','i').test(item.text||''));
@@ -174,7 +183,7 @@ function Block({block,current,page}){
    <div className="m-media-body"><h3>{m.title}</h3>{m.text&&<p>{m.text}</p>}{m.action&&<Action tk={m.action} current={current} className="m-text-link"/>}</div></article>)}</div>;
   case 'people':return <div className="m-people">{block.items.map(p=><figure key={p.name} data-reveal="card"><img src={p.image.image} alt={p.name} loading="lazy"/><figcaption><strong>{p.name}</strong><span>{p.role}</span></figcaption></figure>)}</div>;
   case 'testimonials':return <div className="m-testimonials m-carousel">{block.items.map(t=><figure key={t.name} data-reveal="card"><span className="m-quote-mark" aria-hidden="true">“</span><blockquote>{t.quote.replace(/^["«“]\s*|\s*["»”]$/g,'')}</blockquote><figcaption><strong>{t.name}</strong><span>{t.role}</span></figcaption></figure>)}</div>;
-  case 'quote':return <figure className="m-pullquote" data-reveal="card"><blockquote>{block.quote.replace(/^["«“]\s*|\s*["»”]$/g,'')}</blockquote>{block.sign.length>0&&<figcaption>{block.sign.map((s,i)=>i?<span key={i}>{s}</span>:<strong key={i}>{s}</strong>)}</figcaption>}</figure>;
+  case 'quote':return <Quote block={block}/>;
   case 'courses':return <ul className="m-courses">{block.items.map(tk=>{const [name,code]=tk.t.split(/\s[-–]\s?(?=[A-Z][A-Za-z]{1,6}$)/);return <li key={tk.t} data-reveal="rise"><a href={linkFor(tk.item)}><span className="m-course-code">{code}</span><span className="m-course-name">{name}</span><span aria-hidden="true">→</span></a></li>})}</ul>;
   case 'buttons':return <div className="m-buttons" data-reveal="rise">{block.items.map((tk,i)=><Action key={tk.t} tk={tk} current={current} className={'m-button'+(i?' secondary':'')}/>)}</div>;
   case 'gallery':return <div className="m-gallery m-carousel">{block.images.map(img=><figure key={img.image} data-reveal="card"><img src={img.image} alt="" loading="lazy" width={img.width} height={img.height}/></figure>)}</div>;

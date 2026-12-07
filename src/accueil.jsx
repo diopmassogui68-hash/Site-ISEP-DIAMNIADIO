@@ -2,6 +2,7 @@ import CampusFigures from './CampusFigures.jsx';
 import EcosystemSection from './EcosystemSection.jsx';
 import CampusStrip from './CampusStrip.jsx';
 import {sitePath} from './routes.js';
+import {useState} from 'react';
 const imgBackground = "./assets/ad2591a3-8324-4b91-b744-a17435266fc6.png";
 const imgTikTok = "./assets/4e6332c5-8184-4c2f-928a-104ba79ac0f2.png";
 const imgYouTube = "./assets/afe8c230-25d9-47c7-8ebb-8a8c1260c8ad.png";
@@ -495,6 +496,7 @@ function Link({ className }) {
 }
 
 export default function Acceuil() {
+  const [letterOpen,setLetterOpen]=useState(false);
   return (
     <div className="bg-white relative size-full" data-node-id="495:6470" data-name="Acceuil">
       <div className="absolute backdrop-blur-[6px] bg-white border-[rgba(213,195,188,0.3)] border-b border-solid content-stretch drop-shadow-[0px_1px_1px_rgba(0,0,0,0.05)] flex flex-col items-start left-0 pb-px top-0 w-[1440px]" data-node-id="495:6471" data-name="TopNavBar">
@@ -1286,9 +1288,11 @@ export default function Acceuil() {
               <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-semibold italic justify-center leading-[0] relative shrink-0 text-[#51443f] text-[16px] w-full" data-node-id="495:6812">
                 <p className="leading-[25.6px] mb-0">{`"Bienvenue à l’ISEP-AT Diamniadio.`}</p>
                 <p className="leading-[25.6px] mb-0">Notre mission dépasse largement la simple transmission de connaissances théoriques. Nous avons pour ambition de former des professionnels compétents, des praticiens agiles et des innovateurs capables de répondre efficacement aux exigences d’un monde en constante évolution.</p>
+                <div className="director-more" data-open={letterOpen?"":undefined} id="director-letter-more"><div>
                 <p className="leading-[25.6px] mb-0">À travers une pédagogie centrée sur la pratique, l’expérimentation et l’immersion professionnelle, nous préparons nos étudiants à intégrer rapidement le marché du travail tout en développant leur esprit d’initiative, leur créativité et leur sens des responsabilités.</p>
                 <p className="leading-[25.6px] mb-0">L’ISEP-AT Diamniadio se veut un espace d’excellence, d’innovation et d’ouverture, où chaque apprenant bénéficie d’un accompagnement favorisant son épanouissement académique et professionnel.</p>
                 <p className="leading-[25.6px]">{`Ensemble, nous construisons une jeunesse qualifiée, ambitieuse et prête à contribuer activement au développement du Sénégal de demain."`}</p>
+                </div></div>
               </div>
             </div>
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="495:6813" data-name="Container">
@@ -1305,11 +1309,11 @@ export default function Acceuil() {
             </div>
             <div className="flex h-[45.6px] items-center justify-center relative shrink-0 w-[139px]" data-node-id="495:6818">
               <div className="flex-none scale-x-95 scale-y-95">
-                <a className="bg-[#c89a6b] content-stretch cursor-pointer drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25)] flex flex-col items-center justify-center px-[32px] py-[12px] relative rounded-[30px] w-[146.316px]" data-name="Button">
+                <button type="button" className="director-toggle bg-[#c89a6b] content-stretch cursor-pointer drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25)] flex flex-col items-center justify-center px-[32px] py-[12px] relative rounded-[30px]" data-name="Button" data-local="" aria-expanded={letterOpen} aria-controls="director-letter-more" onClick={()=>setLetterOpen(o=>!o)}>
                   <div className="[word-break:break-word] flex flex-col font-['Public_Sans'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" data-node-id="I495:6818;30:660">
-                    <p className="leading-[24px]">Voir plus</p>
+                    <p className="leading-[24px]">{letterOpen?"Réduire":"Lire toute la lettre"}</p>
                   </div>
-                </a>
+                </button>
               </div>
             </div>
           </div>

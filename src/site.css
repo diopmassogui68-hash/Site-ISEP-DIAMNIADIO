@@ -125,7 +125,9 @@ main:focus:not(:focus-visible) {outline:none}
 .home-layout [data-node-id="495:6475"] {position:absolute;inset:0;height:100%}
 .home-layout [data-node-id="495:6470"] > :not([data-node-id="495:6472"]):not([data-name="TopNavBar"]) {margin-top:var(--hero-extra)}
 .home-layout [data-node-id="495:6673"] {height:calc(833px + var(--graduation-extra))}
-.home-layout [data-node-id="495:6470"] > [data-node-id="495:6620"] {margin-top:calc(var(--hero-extra) + var(--graduation-extra))}
+.home-layout [data-node-id="495:6470"] > [data-node-id="495:6620"][data-name] {margin-top:calc(var(--hero-extra) + var(--graduation-extra))}
+/* Restes de la maquette (titre « Social » et icône TikTok) : le pied de page porte déjà les réseaux. */
+.home-layout [data-node-id="368:1614"],.home-layout [data-node-id="495:6794"],.home-layout [data-node-id="495:6797"],.home-layout [data-node-id="495:6798"],.home-layout [data-node-id="495:6802"]{display:none}
 .graduation-panorama {margin:0;overflow:hidden}
 .graduation-panorama img {display:block;width:100%;height:100%;object-fit:cover;object-position:50% 24%}
 .desktop-art .graduation-panorama {width:1440px;height:var(--art-screen-height);flex:none;margin-left:-64px}
@@ -166,7 +168,7 @@ main:focus:not(:focus-visible) {outline:none}
 .footer-inner{max-width:1440px;margin:auto;padding:0 clamp(22px,4.5vw,64px)}
 .footer-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.32fr);gap:clamp(28px,6vw,110px);align-items:center;padding:clamp(48px,6vw,80px) 0 clamp(44px,5vw,70px);border-bottom:1px solid var(--line)}
 .footer-brand{display:flex;align-items:center;gap:20px;text-decoration:none;color:#fff}
-.footer-brand img{width:clamp(72px,7vw,98px);aspect-ratio:1.23;object-fit:contain;background:#fff;border-radius:14px;padding:6px;box-shadow:0 10px 30px #0000004d}
+.footer-brand img{width:clamp(84px,8vw,112px);height:auto;aspect-ratio:302/191;object-fit:contain;background:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 10px 30px #0000004d}
 .footer-brand h2{font:700 clamp(24px,2.5vw,34px)/1.08 Montserrat,sans-serif;letter-spacing:-.01em;margin:0}
 .footer-brand p{margin:12px 0 0;color:var(--gold);font:600 13px/1.4 Inter,sans-serif;letter-spacing:.02em}
 .footer-about{max-width:46ch;color:var(--muted);font-size:15px;line-height:1.72;margin:30px 0}
@@ -194,7 +196,6 @@ main:focus:not(:focus-visible) {outline:none}
 .foot-contact p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6}
 .foot-contact a{font-size:13.5px;color:var(--muted)}
 .foot-bottom{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px;padding:30px 0 34px;border-top:1px solid var(--line)}
-.foot-bottom::before{content:"";position:absolute;top:-1px;left:50%;width:min(420px,60%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#e3a96b,transparent);box-shadow:0 0 18px 2px #e3a96b55}
 .foot-bottom p{margin:0;color:#c4b0a0;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase}
 .foot-bottom small{display:block;margin-top:6px;color:#8e7867;font-size:10px;letter-spacing:.09em;text-transform:uppercase}
 .foot-bottom nav{display:flex;flex-wrap:wrap;gap:12px 30px}
@@ -476,3 +477,24 @@ html[data-nav-loading="1"]::after{content:"";position:fixed;top:0;left:0;right:0
 .m-drawn-form :is(input,textarea){min-height:52px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--cream);font:16px "Public Sans",sans-serif;color:var(--brown);resize:vertical}
 .m-drawn-form :is(input,textarea):focus{outline:2px solid var(--gold);outline-offset:1px;background:#fff}
 .m-drawn-form button{border:0;cursor:pointer;margin-top:4px}
+
+/* ---------- Mot du directeur : lettre repliable ---------- */
+.desktop-art [data-node-id="495:6808"]{height:auto}
+.director-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.22,1,.36,1)}
+.director-more>div{overflow:hidden;min-height:0;opacity:0;transition:opacity .45s ease}
+.director-more[data-open]{grid-template-rows:1fr}
+.director-more[data-open]>div{opacity:1;transition-delay:.12s}
+.desktop-art [data-node-id="495:6818"]{width:auto;justify-content:flex-start}
+.director-toggle{border:0;font:inherit;white-space:nowrap;transition:background-color .25s ease,transform .25s ease}
+.director-toggle:hover{background:#b8875a}
+.director-toggle:active{transform:scale(.97)}
+.m-letter blockquote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;overflow:hidden}
+.m-letter[data-open] blockquote{display:block}
+.m-letter-toggle{margin-top:14px;padding:0;border:0;background:none;color:var(--brown);font:700 14px/1.4 "Public Sans",sans-serif;letter-spacing:.04em;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+/* ---------- Logo ISEP (fond transparent, proportions respectées) ---------- */
+.brand img{width:auto;height:50px;aspect-ratio:302/191;object-fit:contain}
+@media(max-width:1023px){
+  .brand img{width:auto;height:40px}
+  html[data-page="accueil"]:not([data-scrolled="yes"]) .site-header:not(:has(.expanded)) .brand img{background:#fff;border-radius:10px;padding:3px 5px;box-sizing:content-box;height:34px}
+}

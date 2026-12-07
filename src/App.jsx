@@ -30,7 +30,7 @@ function App({Page,current,content}){
  if(!href||text==='Contactez-nous')continue;
  const a=document.createElement('a');a.href=href;a.append(...block.childNodes);block.append(a);
  }
- for(const control of main.querySelectorAll('a:not([href]),button')){
+ for(const control of main.querySelectorAll('a:not([href]),button:not([data-local])')){
  const text=normalize(control.textContent);
  let href=linkFor({text});
  if(!href && /^découvrir le programme$/i.test(text)&&main.querySelector('#programme'))href=pageLink(current)+'#programme';

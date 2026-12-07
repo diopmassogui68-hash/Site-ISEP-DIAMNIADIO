@@ -5,7 +5,7 @@ import {pages,pageLink} from './routes.js';
 
 export const mainPages=pages.filter(p=>!p.path.includes('/'));
 export const courses=pages.filter(p=>p.path.includes('/'));
-export const logo='./assets/ad2591a3-8324-4b91-b744-a17435266fc6.png';
+export const logo='./assets/isep-logo.png';
 const contact=sitePath("./contact/");
 export const courseNames=['Analyse de performance digitale','Développement front-end','Développement back-end','Réseaux, sécurité et Internet des objets','Administration systèmes, sécurité et cloud','Administration des bases de données','Électromécanique automobile','Électricité et électronique automobile','Carrosserie et peinture automobile','Froid et climatisation'];
 const searchable=pages.map(p=>({...p,title:courseNames[courses.indexOf(p)]||p.label}));
